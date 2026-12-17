@@ -1,11 +1,11 @@
 ---
 name: writing-zh
-description: "Use when writing or editing Chinese text (中文技术文档、文章、博客), together with writing-tech or writing-personal. Covers Chinese punctuation."
+description: "Use when writing or editing Chinese text (中文技术文档、文章、博客), together with writing-tech. Covers Chinese punctuation."
 ---
 
 # 用中文写作
 
-这里只收中文特有的规则。和 `writing-tech` 或 `writing-personal` 一起使用。
+这里只收中文特有的规则。和 `writing-tech` 一起使用。
 
 ## 来源
 

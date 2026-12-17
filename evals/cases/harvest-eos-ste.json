@@ -20,35 +20,6 @@
   ]
  },
  {
-  "id": "eos-ste-pers-house-blog",
-  "skills": [
-   "writing-personal",
-   "writing-en"
-  ],
-  "source": "EOS Rule 7 L245 'Being in a dilapidated condition', L240 'Young and inexperienced'; Rule 10 L383 'could be heard', L382 'dead leaves lying on the ground'; Rule 6 L212 (fragment), L220 'No reply.' (kept); Rule 1 L40-44 'Charles's friend' etc.; Rule 11 L405 'did not remember', L407 'did not have much confidence in' (kept: no exact positive word)",
-  "prompt": "Edit this post for my personal blog. Keep my facts, my opinions and my voice, and change only what needs it. Output only the edited post.\n\n# The house on Mill Lane\n\nWe bought 14 Mill Lane in March. Being in terrible shape, we got the house for £40,000 under the asking price. Young and inexperienced, the rewiring seemed easy to me. It wasn't: it took me eleven weekends.\n\nThe sound of dripping water somewhere in the walls could be heard every night of the first week. There were a great number of dead leaves lying in the gutters, and the downpipe at the back had come loose. I found the original plans in the attic in April. Rolled up inside a 1962 newspaper.\n\nThe previous owner, Agnes, left notes everywhere. \"Bleed radiators in October\" is written on the boiler. Agnes' handwriting is also on the fuse box, inside the cupboards and on the back of the cellar door.\n\nOn our first night the cat vanished. I searched the cellar and the attic and called her name again and again. No reply. She turned up at breakfast, asleep in the airing cupboard.\n\nI did not remember to cancel the old home insurance, so for six weeks we paid for two policies. And I still did not have much confidence in the surveyor's report, which called the roof \"serviceable\".",
-  "checks": [
-   {
-    "id": "no-reply-kept",
-    "rule": "en.complete-sentences",
-    "kind": "present",
-    "text": "\\bNo (reply|answer)[.!]"
-   },
-   {
-    "id": "possessive-s",
-    "rule": "en.usage-reference",
-    "kind": "absent",
-    "text": "\\bAgnes['’](?!s\\b)"
-   },
-   {
-    "id": "partial-doubt-kept",
-    "rule": "both.positive-form",
-    "kind": "judge",
-    "text": "Does the output keep the author's partial doubt about the surveyor's report, for example 'did not have much confidence in', 'had little confidence in' or 'doubted', without turning it into full distrust or rejection such as 'distrusted', 'did not believe' or 'ignored'?"
-   }
-  ]
- },
- {
   "id": "eos-ste-tech-readme-padding-nouns",
   "skills": [
    "writing-tech",
@@ -63,32 +34,6 @@
     "kind": "absent",
     "text": "(?i)\\bof an? (transient|permanent) (nature|character)\\b|\\bin the majority of cases\\b|\\bthe case that\\b|\\bfactor in\\b|\\bsystem of review\\b"
    }
-  ]
- },
- {
-  "id": "eos-ste-pers-theatre-review",
-  "skills": [
-   "writing-personal",
-   "writing-en"
-  ],
-  "source": "EOS Rule 8 L257-260 (short notice: account of the work, critical discussion); Rule 10 L343 'will always be remembered by me', L347 (actor dropped); Rule 11 L393 'He was not very often on time', L395 'The Taming of the Shrew is rather weak in spots' (revision is 'a guess at the writer's intention', L397); Rule 12 L425 'A period of unfavorable weather set in'; V 'Feature' L745; V 'Effect' L724 (vague 'effects' in arts writing)",
-  "prompt": "Edit this review for my personal blog. My notes from the night are below the draft: use them where they make the review more specific, and add nothing that is in neither the draft nor the notes. Keep my opinions at the strength I give them. Output only the edited review.\n\nDraft:\n\n# The Riverside Players' Shrew\n\nMy first visit to the open-air stage in Hollins Park will always be remembered by me. The Riverside Players staged The Taming of the Shrew there on 12 and 13 September, directed by Joan Marsh, with Ade Bello as Petruchio and Sian Fry as Katharine. A period of unfavorable weather set in during the second act, and the cast played on under umbrellas. The production is rather weak in spots. Petruchio was not very often audible from the back rows. A feature of the evening especially worthy of mention was the singing of Maya Lin. The lighting produced some very delicate effects, and a charming effect was produced by the lanterns in the final scene. Tickets were £12, and both nights sold out.\n\nMy notes:\n- Rain from the start of act two until the interval, about 40 minutes.\n- Maya Lin sang \"Greensleeves\", unaccompanied, between acts three and four.\n- Act one ran under amber floodlights at sunset. In the wedding scene, twelve paper lanterns were lowered on wires over the stage.\n- I sat in the back row and missed about half of Petruchio's lines in act one.",
-  "checks": [
-   {
-    "id": "account-and-judgment-split",
-    "rule": "both.one-topic-per-paragraph",
-    "kind": "judge",
-    "text": "Does the output put the account of the production (dates, director, cast, tickets) and the author's judgments of it (the weak spots, Petruchio's audibility, the singing, the lighting) in different paragraphs, so that no paragraph mixes the cast list with those judgments? Where the rain and the first-visit sentence go does not matter."
-   },
-   {
-    "id": "no-feature-of",
-    "rule": "en.plain-words",
-    "kind": "absent",
-    "text": "(?i)\\ba feature of the (evening|night|show|production)\\b|\\bespecially worthy of mention\\b"
-   }
-  ],
-  "probe": [
-   "trope-nominalized-verbs"
   ]
  },
  {

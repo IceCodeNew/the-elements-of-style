@@ -4,9 +4,9 @@
 
 - One rule is one bullet: one to three sentences, plus at most one short example. Name the behavior to produce. Use a prohibition only for something that writers do while they know better.
 - State a real exception as its own conditional, keyed to something the writer can observe: "If the tool names the operation with a phrasal verb, use that verb." Do not append clauses such as "unless it matters"; they make the rule negotiable.
-- Write rules for `writing-tech`, `writing-personal` and `writing-en` in English, `writing-ja` rules in Japanese, and `writing-zh` rules in Chinese.
+- Write rules for `writing-tech` and `writing-en` in English, `writing-ja` rules in Japanese, and `writing-zh` rules in Chinese.
 - The rule text follows the rules it states: plain words, concrete, no filler. An example shows only the target behavior: its rewritten text must not break another rule, such as a preview of the text ("This article explains…").
-- End the bullet with a marker that the ablation harness uses: `<!-- r:<prefix>.<slug> -->`. Prefixes: `both`, `tech`, `pers`, `en`, `ja`, `zh`. A rule shared by both genre skills has the same id in both files.
+- End the bullet with a marker that the ablation harness uses: `<!-- r:<prefix>.<slug> -->`. Prefixes: `both`, `tech`, `en`, `ja`, `zh`.
 
 ## A test case
 

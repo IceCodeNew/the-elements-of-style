@@ -2,7 +2,7 @@
 
 Every rule of every upstream source has one row here with its final outcome. The audit files in `audits/` give the reason for each destination. A rule that reached a candidate skill rule was kept only if the ablation tests in `evals/` showed an effect.
 
-Rows: 1471. Kept through a skill rule: 245. Reached a candidate rule that showed no effect: 181. Excluded at audit or synthesis: 534. Test material only: 511.
+Rows: 1471. Kept through a skill rule: 222. Reached a candidate rule that showed no effect: 183. Removed with `writing-personal`: 21. Excluded at audit or synthesis: 534. Test material only: 511.
 
 ## ASD-STE100 writing rules
 
@@ -26,11 +26,11 @@ Audit: [`audits/ste.md`](audits/ste.md).
 | STE-4 | EN/TECH | kept as `tech.operation-state` in `writing-tech`; candidate rule `en.tense-by-event`, `zh.state-markers` showed no measured effect |
 | STE-5 | EN/TECH | candidate rule `en.ing-clauses` showed no measured effect |
 | STE-6 | TECH | kept as `en.plain-words` in `writing-en` |
-| STE-7 | BOTH | kept as `both.define-and-keep-terms` in `writing-personal`, `writing-tech` |
+| STE-7 | BOTH | kept as `both.define-and-keep-terms` in `writing-tech` |
 | STE-8 | EN/TECH | kept as `tech.established-terms` in `writing-tech` |
 | STE-9 | EN/TECH | kept as `en.noun-clusters` in `writing-en` |
 | STE-10 | EN | kept as `en.complete-sentences` in `writing-en`; candidate rule `tech.format-conventions` showed no measured effect |
-| STE-11 | BOTH | kept as `both.one-topic-per-paragraph` in `writing-personal`; candidate rule `en.paragraph-length` showed no measured effect |
+| STE-11 | BOTH | removed with `writing-personal` (previously `both.one-topic-per-paragraph`); candidate rule `en.paragraph-length` showed no measured effect |
 | STE-12 | TECH | candidate rule `tech.vertical-lists` showed no measured effect |
 | STE-13 | TECH | kept as `tech.warning-placement` in `writing-tech` |
 | STE-14 | TECH | kept as `tech.established-terms` in `writing-tech` |
@@ -51,16 +51,16 @@ Audit: [`audits/eos.md`](audits/eos.md).
 | EOS-R05 | EN | excluded at synthesis: see the audit row |
 | EOS-R06 | EN | kept as `en.complete-sentences` in `writing-en` |
 | EOS-R07 | EN | candidate rule `en.ing-clauses` showed no measured effect |
-| EOS-R08 | BOTH | kept as `both.one-topic-per-paragraph` in `writing-personal` |
-| EOS-R08b | BOTH | kept as `both.state-dont-stage` in `writing-personal` |
+| EOS-R08 | BOTH | removed with `writing-personal` (previously `both.one-topic-per-paragraph`) |
+| EOS-R08b | BOTH | removed with `writing-personal` (previously `both.state-dont-stage`) |
 | EOS-R08c | BOTH | excluded at synthesis: too narrow (dialogue layout in fiction and transcripts) |
 | EOS-R09 | TECH | kept as `tech.point-first` in `writing-tech` |
 | EOS-R10 | BOTH | kept as `both.name-the-actor` in `writing-tech` |
 | EOS-R10b | EN | excluded at synthesis: see the audit row |
 | EOS-R10c | BOTH | kept as `ja.plain-predicates` in `writing-ja`; candidate rule `both.plain-words` showed no measured effect |
 | EOS-R10d | EN | candidate rule `en.real-actor`, `ja.inanimate-subject` showed no measured effect |
-| EOS-R11 | BOTH | kept as `both.positive-form` in `writing-personal`, `writing-tech` |
-| EOS-R11b | BOTH | kept as `both.positive-form` in `writing-personal`, `writing-tech` |
+| EOS-R11 | BOTH | kept as `both.positive-form` in `writing-tech` |
+| EOS-R11b | BOTH | kept as `both.positive-form` in `writing-tech` |
 | EOS-R12 | BOTH | kept as `both.be-specific` in `writing-tech` |
 | EOS-R13 | BOTH | kept as `both.cut-needless-words` in `writing-tech` |
 | EOS-R13b | EN | kept as `en.plain-words` in `writing-en` |
@@ -76,7 +76,7 @@ Audit: [`audits/eos.md`](audits/eos.md).
 | EOS-R17b | BOTH | candidate rule `both.attribute-claims` showed no measured effect |
 | EOS-R17c | BOTH | excluded at synthesis: too narrow (structure of reviews and comparisons) |
 | EOS-R18 | EN | excluded at synthesis: see the audit row |
-| EOS-R18b | PERSONAL | kept as `pers.end-on-the-point` in `writing-personal` |
+| EOS-R18b | PERSONAL | removed with `writing-personal` (previously `pers.end-on-the-point`) |
 | EOS-V00 | BOTH | candidate rule `both.plain-words` showed no measured effect |
 | EOS-V01 | EN | excluded at synthesis: see the audit row |
 | EOS-V02 | EN | excluded at synthesis: see the audit row |
@@ -110,7 +110,7 @@ Audit: [`audits/eos.md`](audits/eos.md).
 | EOS-V28 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | EOS-V29 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | EOS-V30 | EN | excluded at synthesis: dated (sentence-initial "However," is accepted, Chicago) |
-| EOS-V31 | BOTH | kept as `both.show-not-label` in `writing-personal`, `writing-tech` |
+| EOS-V31 | BOTH | kept as `both.show-not-label` in `writing-tech` |
 | EOS-V32 | EN | excluded at synthesis: see the audit row |
 | EOS-V33 | EN | excluded at synthesis: see the audit row |
 | EOS-V34 | EN | excluded at synthesis: see the audit row |
@@ -162,8 +162,8 @@ Audit: [`audits/jtw.md`](audits/jtw.md).
 | Row | Audit destination | Outcome |
 |---|---|---|
 | JTW-0.0 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
-| JTW-1.0 | BOTH | kept as `both.one-topic-per-paragraph` in `writing-personal` |
-| JTW-1.1 | BOTH | kept as `both.one-topic-per-paragraph` in `writing-personal` |
+| JTW-1.0 | BOTH | removed with `writing-personal` (previously `both.one-topic-per-paragraph`) |
+| JTW-1.1 | BOTH | removed with `writing-personal` (previously `both.one-topic-per-paragraph`) |
 | JTW-1.2 | TECH | kept as `tech.point-first` in `writing-tech` |
 | JTW-1.3 | BOTH | kept as `both.name-the-relation` in `writing-tech` |
 | JTW-1.4 | BOTH | kept as `both.say-it-once` in `writing-tech` |
@@ -180,24 +180,24 @@ Audit: [`audits/jtw.md`](audits/jtw.md).
 | JTW-1.11 | BOTH | kept as `ja.kagi-quotes` in `writing-ja` |
 | JTW-1.12 | BOTH | excluded at synthesis: not testable at case length (placement of forward references in long text) |
 | JTW-2.0 | BOTH | kept as `both.claims-match-evidence` in `writing-tech` |
-| JTW-2.1 | BOTH | kept as `both.keep-certainty` in `writing-personal`; kept as `ja.one-hedge` in `writing-ja` |
-| JTW-2.2 | BOTH | kept as `both.name-every-cause` in `writing-personal` |
-| JTW-2.3 | BOTH | kept as `both.name-every-cause` in `writing-personal` |
-| JTW-2.4 | BOTH | kept as `both.define-and-keep-terms` in `writing-personal`, `writing-tech` |
+| JTW-2.1 | BOTH | removed with `writing-personal` (previously `both.keep-certainty`); kept as `ja.one-hedge` in `writing-ja` |
+| JTW-2.2 | BOTH | removed with `writing-personal` (previously `both.name-every-cause`) |
+| JTW-2.3 | BOTH | removed with `writing-personal` (previously `both.name-every-cause`) |
+| JTW-2.4 | BOTH | kept as `both.define-and-keep-terms` in `writing-tech` |
 | JTW-2.5 | BOTH | kept as `both.state-the-mechanism` in `writing-tech` |
 | JTW-2.6 | TECH | candidate rule `tech.tool-limits` showed no measured effect |
 | JTW-2.7 | BOTH | kept as `both.scope-claims` in `writing-tech` |
 | JTW-2.8 | BOTH | excluded at synthesis: not testable at case length (a deferred point resolved in a later section) |
 | JTW-2.9 | BOTH | excluded at synthesis: too narrow (what follows a concession in long-form argument) |
-| JTW-2.10 | BOTH | kept as `both.define-and-keep-terms` in `writing-personal`, `writing-tech` |
-| JTW-2.11 | BOTH | kept as `both.define-and-keep-terms` in `writing-personal`, `writing-tech` |
+| JTW-2.10 | BOTH | kept as `both.define-and-keep-terms` in `writing-tech` |
+| JTW-2.11 | BOTH | kept as `both.define-and-keep-terms` in `writing-tech` |
 | JTW-3.0 | BOTH | excluded at synthesis: framing statement with no behavior of its own |
 | JTW-3.1a | BOTH | excluded at synthesis: not observable in a short text (reader load raised one level at a time) |
 | JTW-3.1b | BOTH | excluded at synthesis: revision bookkeeping after cuts in a long document |
 | JTW-3.1c | BOTH | candidate rule `both.write-for-the-reader` showed no measured effect |
 | JTW-3.2 | TECH | kept as `tech.identifiers-when-used` in `writing-tech` |
 | JTW-3.3 | BOTH | kept as `both.one-reading` in `writing-tech` |
-| JTW-3.4 | BOTH | kept as `both.define-and-keep-terms` in `writing-personal`, `writing-tech`; kept as `ja.type-before-modifiers` in `writing-ja` |
+| JTW-3.4 | BOTH | kept as `both.define-and-keep-terms` in `writing-tech`; kept as `ja.type-before-modifiers` in `writing-ja` |
 | JTW-3.5 | BOTH | excluded at synthesis: too narrow (sequencing several worked examples in long-form text) |
 | JTW-3.6a | TECH | candidate rule `tech.media-roles` showed no measured effect |
 | JTW-3.6b | TECH | excluded at synthesis: a permission (examples in different media may differ) |
@@ -210,32 +210,32 @@ Audit: [`audits/jtw.md`](audits/jtw.md).
 | JTW-4.2 | BOTH | kept as `both.be-specific` in `writing-tech` |
 | JTW-4.3 | JA | kept as `ja.no-anata` in `writing-ja` |
 | JTW-4.4 | BOTH | kept as `both.be-specific` in `writing-tech` |
-| JTW-4.5 | BOTH | kept as `both.define-and-keep-terms` in `writing-personal`, `writing-tech` |
+| JTW-4.5 | BOTH | kept as `both.define-and-keep-terms` in `writing-tech` |
 | JTW-4.6 | TECH | kept as `tech.established-terms` in `writing-tech` |
 | JTW-4.7 | JA | kept as `ja.person-names` in `writing-ja` |
-| JTW-4.8 | TECH | kept as `both.define-and-keep-terms` in `writing-personal`, `writing-tech` |
+| JTW-4.8 | TECH | kept as `both.define-and-keep-terms` in `writing-tech` |
 | JTW-4.9 | JA | kept as `ja.i-adjective-desu` in `writing-ja` |
-| JTW-5.0 | BOTH | kept as `both.state-dont-stage` in `writing-personal` |
-| JTW-5.1 | BOTH | kept as `both.state-dont-stage` in `writing-personal` |
-| JTW-5.2a | BOTH | kept as `both.state-dont-stage` in `writing-personal` |
+| JTW-5.0 | BOTH | removed with `writing-personal` (previously `both.state-dont-stage`) |
+| JTW-5.1 | BOTH | removed with `writing-personal` (previously `both.state-dont-stage`) |
+| JTW-5.2a | BOTH | removed with `writing-personal` (previously `both.state-dont-stage`) |
 | JTW-5.2b | JA | candidate rule `ja.taigen-dome` showed no measured effect |
 | JTW-5.3 | BOTH | kept as `both.sparing-bold` in `writing-tech` |
 | JTW-5.4 | JA | kept as `ja.judgment-form` in `writing-ja` |
-| JTW-5.5 | BOTH | kept as `both.state-dont-stage` in `writing-personal` |
-| JTW-5.6 | BOTH | kept as `both.facts-not-praise` in `writing-personal`, `writing-tech` |
+| JTW-5.5 | BOTH | removed with `writing-personal` (previously `both.state-dont-stage`) |
+| JTW-5.6 | BOTH | kept as `both.facts-not-praise` in `writing-tech` |
 | JTW-5.7 | X-DUP | candidate rule `ja.empty-phrase-forms` showed no measured effect |
 | JTW-5.8 | BOTH | candidate rule `both.real-contrasts` showed no measured effect |
 | JTW-5.9a | TECH | kept as `tech.plain-effect` in `writing-tech` |
 | JTW-5.9b | BOTH | kept as `both.literal-claims` in `writing-tech` |
 | JTW-6.0a | X-DUP | excluded at audit (X-DUP); see the audit row |
-| JTW-6.0b | BOTH | kept as `both.show-not-label` in `writing-personal`, `writing-tech` |
+| JTW-6.0b | BOTH | kept as `both.show-not-label` in `writing-tech` |
 | JTW-6.0c | BOTH | kept as `both.cut-needless-words` in `writing-tech` |
 | JTW-6.1 | BOTH | kept as `both.no-empty-previews` in `writing-tech`; candidate rule `ja.empty-phrase-forms` showed no measured effect |
-| JTW-6.2 | BOTH | kept as `both.show-not-label` in `writing-personal`, `writing-tech` |
-| JTW-6.3 | BOTH | kept as `both.show-not-label` in `writing-personal`, `writing-tech`; candidate rule `en.empty-emphasis` showed no measured effect |
-| JTW-6.4 | BOTH | kept as `both.show-not-label` in `writing-personal`, `writing-tech` |
+| JTW-6.2 | BOTH | kept as `both.show-not-label` in `writing-tech` |
+| JTW-6.3 | BOTH | kept as `both.show-not-label` in `writing-tech`; candidate rule `en.empty-emphasis` showed no measured effect |
+| JTW-6.4 | BOTH | kept as `both.show-not-label` in `writing-tech` |
 | JTW-6.5 | BOTH | kept as `both.cut-needless-words` in `writing-tech`; candidate rule `ja.empty-phrase-forms` showed no measured effect |
-| JTW-6.6 | BOTH | kept as `both.cut-needless-words` in `writing-tech`; kept as `both.keep-certainty` in `writing-personal`; kept as `ja.one-hedge` in `writing-ja` |
+| JTW-6.6 | BOTH | kept as `both.cut-needless-words` in `writing-tech`; removed with `writing-personal` (previously `both.keep-certainty`); kept as `ja.one-hedge` in `writing-ja` |
 | JTW-7.0 | BOTH | kept as `both.literal-claims` in `writing-tech` |
 | JTW-7.1 | BOTH | kept as `ja.calque-verbs` in `writing-ja` |
 | JTW-7.1a | JA | kept as `ja.calque-verbs` in `writing-ja` |
@@ -257,13 +257,13 @@ Audit: [`audits/jtw.md`](audits/jtw.md).
 | JTW-8.4 | BOTH | candidate rule `both.merge-repeated-referents` showed no measured effect |
 | JTW-8.5 | BOTH | kept as `both.cut-needless-words` in `writing-tech` |
 | JTW-8.6 | BOTH | kept as `both.cut-needless-words` in `writing-tech` |
-| JTW-8.7a | TECH | kept as `both.state-dont-stage` in `writing-personal` |
-| JTW-8.7b | TECH | kept as `both.state-dont-stage` in `writing-personal` |
+| JTW-8.7a | TECH | removed with `writing-personal` (previously `both.state-dont-stage`) |
+| JTW-8.7b | TECH | removed with `writing-personal` (previously `both.state-dont-stage`) |
 | JTW-8.8 | BOTH | kept as `both.no-empty-previews` in `writing-tech` |
 | JTW-8.9 | TECH | candidate rule `tech.scope-statement` showed no measured effect |
 | JTW-8.10 | BOTH | candidate rule `both.write-for-the-reader` showed no measured effect |
 | JTW-8.11 | X-DUP | excluded at audit (X-DUP); see the audit row |
-| JTW-8.12 | BOTH | kept as `both.keep-certainty` in `writing-personal`; kept as `ja.one-hedge` in `writing-ja` |
+| JTW-8.12 | BOTH | removed with `writing-personal` (previously `both.keep-certainty`); kept as `ja.one-hedge` in `writing-ja` |
 | JTW-8.13 | JA | excluded at synthesis: not testable as an improvement |
 | JTW-9.0 | BOTH | excluded at synthesis: see the audit row |
 | JTW-9.1 | BOTH | excluded at synthesis: see the audit row |
@@ -271,7 +271,7 @@ Audit: [`audits/jtw.md`](audits/jtw.md).
 | JTW-9.3 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | JTW-9.4 | BOTH | excluded at synthesis: see the audit row |
 | JTW-9.5 | BOTH | excluded at synthesis: a choice of tone with no fixed behavior to test |
-| JTW-10.1 | BOTH | kept as `both.no-phantom-objections` in `writing-personal`, `writing-tech` |
+| JTW-10.1 | BOTH | kept as `both.no-phantom-objections` in `writing-tech` |
 | JTW-10.2 | BOTH | excluded at synthesis: conflicts with both.attribute-claims (unattributed 'people often say' as grounds) |
 | JTW-10.3 | BOTH | kept as `both.claims-match-evidence` in `writing-tech` |
 
@@ -284,7 +284,7 @@ Audit: [`audits/op7418.md`](audits/op7418.md).
 | OP-H01 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
 | OP-H02 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
 | OP-P00 | BOTH | candidate rule `both.revise-without-loss` showed no measured effect |
-| OP-P01 | BOTH | kept as `both.claims-match-evidence` in `writing-tech`; kept as `both.keep-certainty` in `writing-personal`; candidate rule `both.revise-without-loss`, `both.separate-non-causes`, `zh.state-markers` showed no measured effect |
+| OP-P01 | BOTH | kept as `both.claims-match-evidence` in `writing-tech`; removed with `writing-personal` (previously `both.keep-certainty`); candidate rule `both.revise-without-loss`, `both.separate-non-causes`, `zh.state-markers` showed no measured effect |
 | OP-P02 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
 | OP-P03 | BOTH | candidate rule `both.match-house-and-voice` showed no measured effect |
 | OP-P04 | BOTH | candidate rule `both.revise-without-loss` showed no measured effect |
@@ -293,7 +293,7 @@ Audit: [`audits/op7418.md`](audits/op7418.md).
 | OP-P07 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
 | OP-P08 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | OP-P09 | X-DUP | excluded at audit (X-DUP); see the audit row |
-| OP-V01 | PERSONAL | kept as `pers.no-invented-reactions` in `writing-personal` |
+| OP-V01 | PERSONAL | removed with `writing-personal` (previously `pers.no-invented-reactions`) |
 | OP-V02 | TECH | kept as `tech.operation-state` in `writing-tech`; candidate rule `tech.tool-limits` showed no measured effect |
 | OP-V03 | TECH | kept as `tech.neutral-register` in `writing-tech`; candidate rule `zh.four-char` showed no measured effect |
 | OP-V04 | BOTH | kept as `both.name-the-relation` in `writing-tech` |
@@ -313,21 +313,21 @@ Audit: [`audits/op7418.md`](audits/op7418.md).
 | OP-U02 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | OP-U03 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
 | OP-C01 | BOTH | candidate rule `both.real-contrasts` showed no measured effect |
-| OP-C02 | BOTH | kept as `both.state-dont-stage` in `writing-personal` |
-| OP-C03 | BOTH | kept as `both.state-dont-stage` in `writing-personal` |
+| OP-C02 | BOTH | removed with `writing-personal` (previously `both.state-dont-stage`) |
+| OP-C03 | BOTH | removed with `writing-personal` (previously `both.state-dont-stage`) |
 | OP-C04 | BOTH | kept as `both.no-empty-previews` in `writing-tech`; candidate rule `ja.empty-phrase-forms` showed no measured effect |
-| OP-C05 | BOTH | kept as `both.no-phantom-objections` in `writing-personal`, `writing-tech` |
+| OP-C05 | BOTH | kept as `both.no-phantom-objections` in `writing-tech` |
 | OP-C06 | BOTH | candidate rule `both.list-what-is-there` showed no measured effect |
 | OP-C07 | BOTH | candidate rule `both.merge-repeated-referents`, `zh.subject-omission` showed no measured effect |
 | OP-C08 | BOTH | kept as `both.name-the-relation` in `writing-tech`; candidate rule `zh.dash-form` showed no measured effect |
-| OP-C09 | BOTH | kept as `both.keep-certainty` in `writing-personal` |
+| OP-C09 | BOTH | removed with `writing-personal` (previously `both.keep-certainty`) |
 | OP-C10 | BOTH | kept as `en.hyphenation` in `writing-en` |
 | OP-C11 | BOTH | kept as `both.name-the-actor` in `writing-tech` |
 | OP-C12 | BOTH | candidate rule `both.plain-words`, `zh.plain-words` showed no measured effect |
-| OP-C13 | BOTH | kept as `both.facts-not-praise` in `writing-personal`, `writing-tech`; candidate rule `zh.significance-tail` showed no measured effect |
+| OP-C13 | BOTH | kept as `both.facts-not-praise` in `writing-tech`; candidate rule `zh.significance-tail` showed no measured effect |
 | OP-C14 | BOTH | kept as `both.be-specific` in `writing-tech` |
-| OP-C15 | BOTH | kept as `both.facts-not-praise` in `writing-personal`, `writing-tech`; candidate rule `en.ing-rider`, `zh.significance-tail` showed no measured effect |
-| OP-C16 | BOTH | kept as `both.facts-not-praise` in `writing-personal`, `writing-tech` |
+| OP-C15 | BOTH | kept as `both.facts-not-praise` in `writing-tech`; candidate rule `en.ing-rider`, `zh.significance-tail` showed no measured effect |
+| OP-C16 | BOTH | kept as `both.facts-not-praise` in `writing-tech` |
 | OP-C17 | BOTH | candidate rule `both.attribute-claims` showed no measured effect |
 | OP-C18 | BOTH | candidate rule `both.plain-words` showed no measured effect |
 | OP-C19 | BOTH | kept as `both.sparing-bold` in `writing-tech` |
@@ -417,7 +417,7 @@ Audit: [`audits/blader.md`](audits/blader.md).
 | BH-V02 | PERSONAL | candidate rule `pers.keep-author-voice` showed no measured effect |
 | BH-V03 | BOTH | candidate rule `both.match-house-and-voice` showed no measured effect |
 | BH-V04 | PERSONAL | candidate rule `pers.keep-author-voice`, `pers.keep-mixed-feelings`, `pers.state-the-view` showed no measured effect |
-| BH-V05 | PERSONAL | kept as `pers.no-invented-reactions` in `writing-personal` |
+| BH-V05 | PERSONAL | removed with `writing-personal` (previously `pers.no-invented-reactions`) |
 | BH-V06 | TECH | kept as `tech.neutral-register` in `writing-tech` |
 | BH-V07 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | BH-R01 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
@@ -428,24 +428,24 @@ Audit: [`audits/blader.md`](audits/blader.md).
 | BH-SA0 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
 | BH-P01 | BOTH | candidate rule `both.real-contrasts` showed no measured effect |
 | BH-P02a | BOTH | kept as `both.say-it-once` in `writing-tech` |
-| BH-P02b | BOTH | kept as `both.state-dont-stage` in `writing-personal`; candidate rule `ja.taigen-dome` showed no measured effect |
+| BH-P02b | BOTH | removed with `writing-personal` (previously `both.state-dont-stage`); candidate rule `ja.taigen-dome` showed no measured effect |
 | BH-P02c | EN | candidate rule `en.caps-emphasis` showed no measured effect |
-| BH-P03 | BOTH | kept as `both.state-dont-stage` in `writing-personal` |
+| BH-P03 | BOTH | removed with `writing-personal` (previously `both.state-dont-stage`) |
 | BH-P04 | BOTH | kept as `both.no-empty-previews` in `writing-tech`; candidate rule `ja.empty-phrase-forms` showed no measured effect |
-| BH-P05 | BOTH | kept as `both.no-phantom-objections` in `writing-personal`, `writing-tech` |
+| BH-P05 | BOTH | kept as `both.no-phantom-objections` in `writing-tech` |
 | BH-SB0 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | BH-P06 | BOTH | candidate rule `both.list-what-is-there` showed no measured effect |
 | BH-P07 | BOTH | candidate rule `both.merge-repeated-referents`, `ja.subject-inheritance` showed no measured effect |
 | BH-P08 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
-| BH-P09 | BOTH | kept as `both.keep-certainty` in `writing-personal`; kept as `ja.one-hedge` in `writing-ja` |
+| BH-P09 | BOTH | removed with `writing-personal` (previously `both.keep-certainty`); kept as `ja.one-hedge` in `writing-ja` |
 | BH-P10 | EN | kept as `en.hyphenation` in `writing-en` |
 | BH-P11 | BOTH | kept as `both.name-the-actor` in `writing-tech` |
 | BH-SC0 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | BH-P12 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
-| BH-P13 | BOTH | kept as `both.facts-not-praise` in `writing-personal`, `writing-tech` |
+| BH-P13 | BOTH | kept as `both.facts-not-praise` in `writing-tech` |
 | BH-P14 | BOTH | kept as `both.be-specific` in `writing-tech` |
 | BH-P15 | EN | candidate rule `en.ing-rider` showed no measured effect |
-| BH-P16 | BOTH | kept as `both.facts-not-praise` in `writing-personal`, `writing-tech` |
+| BH-P16 | BOTH | kept as `both.facts-not-praise` in `writing-tech` |
 | BH-P17 | BOTH | kept as `ja.name-the-thinker` in `writing-ja`; candidate rule `both.attribute-claims` showed no measured effect |
 | BH-P18 | EN | candidate rule `en.copula-verbs` showed no measured effect |
 | BH-SD0 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
@@ -465,7 +465,7 @@ Audit: [`audits/blader.md`](audits/blader.md).
 | BH-P25b | TECH | kept as `tech.no-production-narration` in `writing-tech` |
 | BH-P25c | BOTH | kept as `both.no-empty-previews` in `writing-tech` |
 | BH-SF0 | X-DUP | excluded at audit (X-DUP); see the audit row |
-| BH-P26 | BOTH | kept as `both.answer-first-in-replies` in `writing-personal`, `writing-tech` |
+| BH-P26 | BOTH | kept as `both.answer-first-in-replies` in `writing-tech` |
 | BH-N01 | BOTH | candidate rule `both.revise-without-loss` showed no measured effect |
 | BH-N02 | BOTH | candidate rule `both.keep-literals` showed no measured effect |
 | BH-N03 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
@@ -491,12 +491,12 @@ Audit: [`audits/blader.md`](audits/blader.md).
 | BH-AG-W01 | TECH | kept as `tech.point-first` in `writing-tech` |
 | BH-AG-W02 | TECH | candidate rule `both.plain-words` showed no measured effect |
 | BH-AG-W03 | TECH | kept as `tech.short-sentences` in `writing-tech` |
-| BH-AG-W04 | TECH | kept as `both.define-and-keep-terms` in `writing-personal`, `writing-tech` |
+| BH-AG-W04 | TECH | kept as `both.define-and-keep-terms` in `writing-tech` |
 | BH-AG-W05 | TECH | kept as `ja.judgment-form` in `writing-ja`; kept as `tech.requirement-keywords` in `writing-tech`; candidate rule `en.spec-modals` showed no measured effect |
 | BH-AG-W06 | BOTH | kept as `both.lists-vs-prose` in `writing-tech` |
 | BH-AG-W07 | BOTH | kept as `both.cut-needless-words` in `writing-tech`; kept as `ja.plain-predicates` in `writing-ja` |
 | BH-AG-W08 | TECH | candidate rule `tech.first-mention` showed no measured effect |
-| BH-AG-W09 | TECH | kept as `both.positive-form` in `writing-personal`, `writing-tech` |
+| BH-AG-W09 | TECH | kept as `both.positive-form` in `writing-tech` |
 | BH-AG-W10 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | BH-AG-W11 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | BH-AG-E01 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
@@ -520,7 +520,7 @@ Audit: [`audits/stop-slop.md`](audits/stop-slop.md).
 | SS-C6b | X-DUP | excluded at audit (X-DUP); see the audit row |
 | SS-C6c | X-DUP | excluded at audit (X-DUP); see the audit row |
 | SS-C6d | X-DUP | excluded at audit (X-DUP); see the audit row |
-| SS-C7 | BOTH | kept as `both.keep-certainty` in `writing-personal`; kept as `both.no-phantom-objections` in `writing-personal`, `writing-tech`; candidate rule `both.write-for-the-reader` showed no measured effect |
+| SS-C7 | BOTH | removed with `writing-personal` (previously `both.keep-certainty`); kept as `both.no-phantom-objections` in `writing-tech`; candidate rule `both.write-for-the-reader` showed no measured effect |
 | SS-C8 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
 | SS-Q01 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | SS-Q02 | X-DUP | excluded at audit (X-DUP); see the audit row |
@@ -556,9 +556,9 @@ Audit: [`audits/stop-slop.md`](audits/stop-slop.md).
 | SS-ST19 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | SS-ST20 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | SS-ST21 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
-| SS-ST22 | BOTH | kept as `both.positive-form` in `writing-personal`, `writing-tech` |
+| SS-ST22 | BOTH | kept as `both.positive-form` in `writing-tech` |
 | SS-ST23 | BOTH | kept as `both.name-the-actor` in `writing-tech` |
-| SS-ST24 | PERSONAL | kept as `pers.reader-in-scene` in `writing-personal` |
+| SS-ST24 | PERSONAL | removed with `writing-personal` (previously `pers.reader-in-scene`) |
 | SS-ST25 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
 | SS-ST26 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | SS-ST27 | BOTH | kept as `both.scope-claims` in `writing-tech` |
@@ -575,14 +575,14 @@ Audit: [`audits/stop-slop.md`](audits/stop-slop.md).
 | SS-ST38 | BOTH | kept as `both.scope-claims` in `writing-tech` |
 | SS-ST39 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | SS-P01 | BOTH | kept as `both.no-empty-previews` in `writing-tech` |
-| SS-P02 | BOTH | kept as `both.show-not-label` in `writing-personal`, `writing-tech` |
+| SS-P02 | BOTH | kept as `both.show-not-label` in `writing-tech` |
 | SS-P03 | BOTH | candidate rule `both.plain-words` showed no measured effect |
 | SS-P04 | BOTH | kept as `both.cut-needless-words` in `writing-tech`; candidate rule `en.empty-emphasis` showed no measured effect |
 | SS-P05 | BOTH | kept as `both.cut-needless-words` in `writing-tech` |
 | SS-P06 | PERSONAL | candidate rule `ja.empty-phrase-forms`, `pers.no-signposts` showed no measured effect |
-| SS-P07 | PERSONAL | kept as `pers.specific-admission` in `writing-personal` |
-| SS-P08 | BOTH | kept as `both.show-not-label` in `writing-personal`, `writing-tech` |
-| SS-P09 | BOTH | kept as `both.show-not-label` in `writing-personal`, `writing-tech` |
+| SS-P07 | PERSONAL | removed with `writing-personal` (previously `pers.specific-admission`) |
+| SS-P08 | BOTH | kept as `both.show-not-label` in `writing-tech` |
+| SS-P09 | BOTH | kept as `both.show-not-label` in `writing-tech` |
 | SS-E1 | X-DUP | excluded at audit (X-DUP); see the audit row |
 | SS-E2a | X-DUP | excluded at audit (X-DUP); see the audit row |
 | SS-E2b | X-DEAI | excluded at audit (X-DEAI); see the audit row |
@@ -619,7 +619,7 @@ Audit: [`audits/wikipedia.md`](audits/wikipedia.md).
 | WP-G08 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
 | WP-G09 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
 | WP-C00 | BOTH | kept as `both.be-specific` in `writing-tech` |
-| WP-C01 | BOTH | kept as `both.facts-not-praise` in `writing-personal`, `writing-tech` |
+| WP-C01 | BOTH | kept as `both.facts-not-praise` in `writing-tech` |
 | WP-C01a | X-DUP | excluded at audit (X-DUP); see the audit row |
 | WP-C01b | X-DUP | excluded at audit (X-DUP); see the audit row |
 | WP-C01c | X-DUP | excluded at audit (X-DUP); see the audit row |
@@ -627,14 +627,14 @@ Audit: [`audits/wikipedia.md`](audits/wikipedia.md).
 | WP-C02 | BOTH | candidate rule `both.attribute-claims` showed no measured effect |
 | WP-C02a | BOTH | candidate rule `both.attribute-claims` showed no measured effect |
 | WP-C02b | X-DEAI | excluded at audit (X-DEAI); see the audit row |
-| WP-C03 | BOTH | kept as `both.facts-not-praise` in `writing-personal`, `writing-tech`; candidate rule `en.ing-rider` showed no measured effect |
-| WP-C04 | BOTH | kept as `both.facts-not-praise` in `writing-personal`, `writing-tech` |
+| WP-C03 | BOTH | kept as `both.facts-not-praise` in `writing-tech`; candidate rule `en.ing-rider` showed no measured effect |
+| WP-C04 | BOTH | kept as `both.facts-not-praise` in `writing-tech` |
 | WP-C04a | X-DUP | excluded at audit (X-DUP); see the audit row |
 | WP-C04b | X-DUP | excluded at audit (X-DUP); see the audit row |
 | WP-C05 | BOTH | kept as `both.be-specific` in `writing-tech` |
 | WP-C06 | BOTH | candidate rule `both.attribute-claims` showed no measured effect |
 | WP-C06a | BOTH | candidate rule `both.list-what-is-there` showed no measured effect |
-| WP-C07 | BOTH | kept as `both.facts-not-praise` in `writing-personal`, `writing-tech` |
+| WP-C07 | BOTH | kept as `both.facts-not-praise` in `writing-tech` |
 | WP-C08 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
 | WP-L00 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
 | WP-L01 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
@@ -747,14 +747,14 @@ Audit: [`audits/wikipedia.md`](audits/wikipedia.md).
 | WP-IE08 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
 | WP-H00 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
 | WP-H01 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
-| WP-H02 | BOTH | kept as `both.show-not-label` in `writing-personal`, `writing-tech`; candidate rule `en.empty-emphasis` showed no measured effect |
+| WP-H02 | BOTH | kept as `both.show-not-label` in `writing-tech`; candidate rule `en.empty-emphasis` showed no measured effect |
 | WP-H03 | BOTH | kept as `both.say-it-once` in `writing-tech` |
 | WP-H04 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
 | WP-H05 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
 | WP-H05a | X-DEAI | excluded at audit (X-DEAI); see the audit row |
 | WP-H06 | X-DEAI | excluded at audit (X-DEAI); see the audit row |
 | WP-H07 | X-SCOPE | excluded at audit (X-SCOPE); see the audit row |
-| WP-H08 | TECH | kept as `both.define-and-keep-terms` in `writing-personal`, `writing-tech` |
+| WP-H08 | TECH | kept as `both.define-and-keep-terms` in `writing-tech` |
 
 ## Fenng/tech-doc-style-chinese
 
@@ -1174,22 +1174,22 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DZ-2.12 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DZ-2.13 | X-DUP | test material in cases `deslop-zh-tech-cache-article`, `deslop-zh-tech-paper-abstract` |
 | DZ-2.14 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DZ-2.15 | X-DUP | test material in cases `deslop-zh-pers-market-reply` |
+| DZ-2.15 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DZ-2.16 | X-DUP | test material in cases `deslop-zh-tech-arch-note` |
 | DZ-3.1 | BOTH | test material in cases `deslop-zh-tech-cache-article`, `deslop-zh-tech-search-article` |
-| DZ-3.2 | BOTH | test material in cases `deslop-zh-pers-rewrite-blog` |
-| DZ-3.3 | X-DUP | test material in cases `deslop-zh-pers-book-note`, `deslop-zh-tech-cache-article` |
-| DZ-3.4 | BOTH | test material in cases `deslop-zh-pers-book-note`, `deslop-zh-tech-cache-article`, `deslop-zh-tech-search-article` |
-| DZ-3.5 | PERSONAL | test material in cases `deslop-zh-pers-book-note`, `deslop-zh-pers-rewrite-blog` |
-| DZ-3.6 | ZH | test material in cases `deslop-zh-pers-rewrite-blog`, `deslop-zh-tech-k8s-blog` |
+| DZ-3.2 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
+| DZ-3.3 | X-DUP | test material in cases `deslop-zh-tech-cache-article` |
+| DZ-3.4 | BOTH | test material in cases `deslop-zh-tech-cache-article`, `deslop-zh-tech-search-article` |
+| DZ-3.5 | PERSONAL | test material; its personal-writing cases were removed with `writing-personal` |
+| DZ-3.6 | ZH | test material in cases `deslop-zh-tech-k8s-blog` |
 | DZ-3.7a | ZH | test material in cases `deslop-zh-tech-api-quickstart` |
 | DZ-3.7b | X-DEAI | test material; no case that uses its examples survived the case ablation |
-| DZ-3.7c | BOTH | test material in cases `deslop-zh-pers-travel-post`, `deslop-zh-tech-paper-abstract` |
-| DZ-3.7d | BOTH | test material in cases `deslop-zh-pers-travel-post`, `deslop-zh-tech-paper-abstract` |
-| DZ-3.7e | BOTH | test material in cases `deslop-zh-pers-travel-post`, `deslop-zh-tech-api-quickstart` |
-| DZ-3.7f | BOTH | test material in cases `deslop-zh-pers-travel-post` |
-| DZ-3.7g | BOTH | test material in cases `deslop-zh-pers-travel-post` |
-| DZ-3.7h | BOTH | test material in cases `deslop-zh-pers-travel-post`, `deslop-zh-tech-paper-abstract` |
+| DZ-3.7c | BOTH | test material in cases `deslop-zh-tech-paper-abstract` |
+| DZ-3.7d | BOTH | test material in cases `deslop-zh-tech-paper-abstract` |
+| DZ-3.7e | BOTH | test material in cases `deslop-zh-tech-api-quickstart` |
+| DZ-3.7f | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
+| DZ-3.7g | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
+| DZ-3.7h | BOTH | test material in cases `deslop-zh-tech-paper-abstract` |
 | DZ-3.8a | ZH | test material; no case that uses its examples survived the case ablation |
 | DZ-3.8b | ZH | test material in cases `deslop-zh-tech-k8s-blog` |
 | DZ-3.8c | X-DUP | test material; no case that uses its examples survived the case ablation |
@@ -1207,7 +1207,7 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DZ-3.10c | X-DUP | test material in cases `deslop-zh-tech-api-quickstart`, `deslop-zh-tech-ops-note` |
 | DZ-3.11a | ZH/TECH | test material; no case that uses its examples survived the case ablation |
 | DZ-3.11b | BOTH | test material in cases `deslop-zh-tech-search-article` |
-| DZ-3.12a | BOTH | test material in cases `deslop-zh-pers-reply-comments`, `deslop-zh-tech-cache-article` |
+| DZ-3.12a | BOTH | test material in cases `deslop-zh-tech-cache-article` |
 | DZ-3.12b | BOTH | test material in cases `deslop-zh-tech-search-article` |
 | DZ-3.13 | BOTH | test material in cases `deslop-zh-tech-cache-article` |
 | DZ-3.14a | X-DUP | test material; no case that uses its examples survived the case ablation |
@@ -1228,7 +1228,7 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DZ-4.2a | TECH | test material; no case that uses its examples survived the case ablation |
 | DZ-4.2b | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DZ-4.2c | TECH | test material; no case that uses its examples survived the case ablation |
-| DZ-4.2d | ZH | test material in cases `deslop-zh-pers-rewrite-blog`, `deslop-zh-tech-search-article` |
+| DZ-4.2d | ZH | test material in cases `deslop-zh-tech-search-article` |
 | DZ-4.2e | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DZ-4.2f | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DZ-4.2g | X-DUP | test material; no case that uses its examples survived the case ablation |
@@ -1286,7 +1286,7 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DZ-5.17 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DZ-5.18 | X-DUP | test material in cases `deslop-zh-tech-paper-abstract` |
 | DZ-5.19 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DZ-5.20 | ZH | test material in cases `deslop-zh-pers-travel-post` |
+| DZ-5.20 | ZH | test material; its personal-writing cases were removed with `writing-personal` |
 | DZ-5.21 | ZH | test material; no case that uses its examples survived the case ablation |
 | DZ-6.1 | X-SCOPE | test material; no case that uses its examples survived the case ablation |
 | DZ-6.2 | X-DUP | test material; no case that uses its examples survived the case ablation |
@@ -1318,35 +1318,35 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DE-Q12 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DE-Q13 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DE-Q14 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DE-P01 | X-DUP | test material in cases `deslop-en-pers-newsletter-api`, `deslop-en-tech-outbox-blog` |
-| DE-P02a | X-DUP | test material in cases `deslop-en-pers-newsletter-api`, `deslop-en-pers-travel-post`, `deslop-en-tech-readme`, `deslop-pers-reproducibility-essay` |
+| DE-P01 | X-DUP | test material in cases `deslop-en-tech-outbox-blog` |
+| DE-P02a | X-DUP | test material in cases `deslop-en-tech-readme` |
 | DE-P02b | X-DUP | test material in cases `deslop-en-tech-abstract` |
 | DE-P03 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DE-P04 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DE-P05 | X-DUP | test material in cases `deslop-en-tech-outbox-blog` |
-| DE-P06 | X-DUP | test material in cases `deslop-en-pers-pipelines` |
-| DE-P07 | BOTH | test material in cases `deslop-en-pers-pipelines` |
-| DE-P08 | X-DEAI | test material in cases `deslop-en-pers-newsletter-api` |
-| DE-P09 | BOTH | test material in cases `deslop-en-pers-pipelines` |
-| DE-P10 | BOTH | test material in cases `deslop-en-pers-newsletter-api` |
+| DE-P06 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DE-P07 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
+| DE-P08 | X-DEAI | test material; its personal-writing cases were removed with `writing-personal` |
+| DE-P09 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
+| DE-P10 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
 | DE-P11 | X-DUP | test material in cases `deslop-en-tech-outbox-blog` |
-| DE-P12 | EN | test material in cases `deslop-en-pers-travel-post`, `deslop-en-tech-abstract` |
+| DE-P12 | EN | test material in cases `deslop-en-tech-abstract` |
 | DE-P13 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DE-P14 | BOTH | test material in cases `deslop-en-tech-outbox-blog`, `deslop-en-tech-readme`, `deslop-pers-reproducibility-essay` |
-| DE-P15 | BOTH | test material in cases `deslop-en-pers-travel-post`, `deslop-en-tech-abstract`, `deslop-en-tech-cover-letter` |
-| DE-P16 | BOTH | test material in cases `deslop-en-pers-newsletter-api` |
-| DE-P17 | BOTH | test material in cases `deslop-en-pers-newsletter-api` |
-| DE-P18 | BOTH | test material in cases `deslop-en-pers-newsletter-api` |
-| DE-P19 | X-DUP | test material in cases `deslop-en-pers-pipelines`, `deslop-en-pers-travel-post`, `deslop-pers-reproducibility-essay` |
-| DE-P20 | X-DUP | test material in cases `deslop-en-pers-travel-post` |
-| DE-P21 | PERSONAL | test material in cases `deslop-en-pers-newsletter-api`, `deslop-en-pers-pipelines`, `deslop-pers-reproducibility-essay` |
+| DE-P14 | BOTH | test material in cases `deslop-en-tech-outbox-blog`, `deslop-en-tech-readme` |
+| DE-P15 | BOTH | test material in cases `deslop-en-tech-abstract`, `deslop-en-tech-cover-letter` |
+| DE-P16 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
+| DE-P17 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
+| DE-P18 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
+| DE-P19 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DE-P20 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DE-P21 | PERSONAL | test material; its personal-writing cases were removed with `writing-personal` |
 | DE-P22 | BOTH | test material in cases `deslop-en-tech-outbox-blog` |
 | DE-P23 | BOTH | test material in cases `deslop-en-tech-outbox-blog`, `deslop-en-tech-readme` |
 | DE-P24 | BOTH | test material in cases `deslop-en-tech-readme` |
 | DE-P25 | X-DEAI | test material; no case that uses its examples survived the case ablation |
 | DE-G01 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DE-G02 | X-DUP | test material in cases `deslop-en-pers-pipelines` |
-| DE-G03 | BOTH | test material in cases `deslop-pers-reproducibility-essay` |
+| DE-G02 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DE-G03 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
 | DE-G04 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DE-G05 | X-DUP | test material in cases `deslop-en-tech-discussion` |
 | DE-G06 | X-DUP | test material in cases `deslop-sci-grant-aims` |
@@ -1362,11 +1362,11 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DE-G16 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DE-G17 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DE-V01 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DE-V02 | X-DUP | test material in cases `deslop-en-pers-travel-post` |
+| DE-V02 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DE-V03 | EN | test material in cases `deslop-en-tech-readme` |
 | DE-V04 | EN | test material; no case that uses its examples survived the case ablation |
 | DE-V05 | EN | test material in cases `deslop-en-tech-readme` |
-| DE-V06 | X-DUP | test material in cases `deslop-en-pers-travel-post` |
+| DE-V06 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DE-V07 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DE-V08 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DE-V09 | EN | test material in cases `deslop-en-tech-discussion` |
@@ -1375,9 +1375,9 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DE-V12 | EN | test material; no case that uses its examples survived the case ablation |
 | DE-V13 | EN | test material in cases `deslop-en-tech-readme` |
 | DE-V14 | X-DUP | test material in cases `deslop-en-tech-readme`, `deslop-sci-grant-aims` |
-| DE-V15 | EN | test material in cases `deslop-en-pers-travel-post` |
+| DE-V15 | EN | test material; its personal-writing cases were removed with `writing-personal` |
 | DE-V16 | EN | test material in cases `deslop-sci-grant-aims` |
-| DE-V17 | EN | test material in cases `deslop-en-pers-travel-post` |
+| DE-V17 | EN | test material; its personal-writing cases were removed with `writing-personal` |
 | DE-V18 | EN | test material in cases `deslop-en-tech-readme` |
 | DE-V19 | EN | test material in cases `deslop-en-tech-abstract` |
 | DE-V20 | EN | test material in cases `deslop-en-tech-readme` |
@@ -1387,9 +1387,9 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DE-V24 | EN | test material; no case that uses its examples survived the case ablation |
 | DE-V25 | EN | test material in cases `deslop-en-tech-readme` |
 | DE-V26 | EN | test material; no case that uses its examples survived the case ablation |
-| DE-H1 | EN | test material in cases `deslop-en-pers-travel-post`, `deslop-en-tech-discussion` |
-| DE-H2 | EN | test material in cases `deslop-en-pers-travel-post`, `deslop-sci-grant-aims` |
-| DE-H3 | X-DUP | test material in cases `deslop-en-pers-travel-post`, `deslop-en-tech-readme` |
+| DE-H1 | EN | test material in cases `deslop-en-tech-discussion` |
+| DE-H2 | EN | test material in cases `deslop-sci-grant-aims` |
+| DE-H3 | X-DUP | test material in cases `deslop-en-tech-readme` |
 | DE-H4 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DE-H5 | X-DUP | test material in cases `deslop-en-tech-cover-letter`, `deslop-en-tech-discussion`, `deslop-en-tech-outbox-blog`, `deslop-en-tech-readme` |
 | DE-X1 | X-SCOPE | test material; no case that uses its examples survived the case ablation |
@@ -1407,11 +1407,11 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DS-W1 | X-SCOPE | test material; no case that uses its examples survived the case ablation |
 | DS-C1 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-C2 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-C3 | X-DUP | test material in cases `deslop-en-pers-travel-post`, `deslop-en-tech-abstract`, `deslop-en-tech-discussion` |
+| DS-C3 | X-DUP | test material in cases `deslop-en-tech-abstract`, `deslop-en-tech-discussion` |
 | DS-C4 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-C5a | X-DUP | test material in cases `deslop-en-pers-pipelines` |
-| DS-C5b | X-DUP | test material in cases `deslop-en-pers-pipelines` |
-| DS-C5c | X-DUP | test material in cases `deslop-en-pers-pipelines` |
+| DS-C5a | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-C5b | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-C5c | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-C5d | TECH | test material in cases `deslop-en-tech-discussion`, `deslop-sci-grant-aims` |
 | DS-C6a | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-C6b | X-DUP | test material in cases `deslop-sci-grant-aims` |
@@ -1427,7 +1427,7 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DS-C9 | X-DUP | test material in cases `deslop-en-tech-discussion`, `deslop-en-tech-readme` |
 | DS-C10a | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-C10b | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-C10c | X-DUP | test material in cases `deslop-en-pers-newsletter-api` |
+| DS-C10c | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-Q01 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-Q02 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-Q03 | X-DUP | test material; no case that uses its examples survived the case ablation |
@@ -1448,7 +1448,7 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DS-S1 | X-SCOPE | test material; no case that uses its examples survived the case ablation |
 | DS-R1 | X-SCOPE | test material; no case that uses its examples survived the case ablation |
 | DS-E0a | X-DUP | test material in cases `deslop-en-tech-cover-letter` |
-| DS-E0b | X-DUP | test material in cases `deslop-en-pers-pipelines` |
+| DS-E0b | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-ST01 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST02 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST03 | X-DUP | test material; no case that uses its examples survived the case ablation |
@@ -1462,24 +1462,24 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DS-ST11 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST12 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST13 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-ST14 | X-DUP | test material in cases `deslop-en-pers-pipelines` |
+| DS-ST14 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-ST15 | X-DEAI | test material in cases `deslop-en-tech-readme` |
 | DS-ST16 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST17 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST18 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-ST19 | X-DUP | test material in cases `deslop-en-pers-newsletter-api` |
-| DS-ST20 | X-DUP | test material in cases `deslop-en-pers-newsletter-api` |
-| DS-ST21 | X-DUP | test material in cases `deslop-en-pers-pipelines` |
-| DS-ST22 | X-DUP | test material in cases `deslop-en-pers-pipelines` |
+| DS-ST19 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-ST20 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-ST21 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-ST22 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-ST23 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST24 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST25 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST26 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-ST27 | X-DUP | test material in cases `deslop-en-pers-pipelines` |
-| DS-ST28 | X-DUP | test material in cases `deslop-en-pers-newsletter-api` |
-| DS-ST29 | X-DUP | test material in cases `deslop-en-pers-newsletter-api` |
-| DS-ST30 | X-DUP | test material in cases `deslop-en-pers-newsletter-api` |
-| DS-ST31 | BOTH | test material in cases `deslop-en-pers-newsletter-api` |
+| DS-ST27 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-ST28 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-ST29 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-ST30 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-ST31 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-ST32 | X-DUP | test material in cases `deslop-en-tech-readme` |
 | DS-ST33 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST34 | X-DUP | test material; no case that uses its examples survived the case ablation |
@@ -1487,11 +1487,11 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DS-ST36 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST37 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST38 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-ST39 | X-DUP | test material in cases `deslop-en-pers-newsletter-api`, `deslop-en-tech-discussion` |
-| DS-ST40 | X-DUP | test material in cases `deslop-en-pers-travel-post`, `deslop-en-tech-discussion` |
-| DS-ST41 | X-DUP | test material in cases `deslop-en-pers-newsletter-api`, `deslop-en-pers-travel-post`, `deslop-en-tech-python-glossary` |
-| DS-ST42 | BOTH | test material in cases `deslop-en-pers-newsletter-api` |
-| DS-ST43 | X-DUP | test material in cases `deslop-en-pers-travel-post`, `deslop-en-tech-discussion` |
+| DS-ST39 | X-DUP | test material in cases `deslop-en-tech-discussion` |
+| DS-ST40 | X-DUP | test material in cases `deslop-en-tech-discussion` |
+| DS-ST41 | X-DUP | test material in cases `deslop-en-tech-python-glossary` |
+| DS-ST42 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-ST43 | X-DUP | test material in cases `deslop-en-tech-discussion` |
 | DS-ST44 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST45 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST46 | X-DUP | test material; no case that uses its examples survived the case ablation |
@@ -1508,39 +1508,39 @@ Audit: [`audits/deslop.md`](audits/deslop.md).
 | DS-ST57 | X-DEAI | test material; no case that uses its examples survived the case ablation |
 | DS-ST58 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST59 | BOTH | test material in cases `deslop-en-tech-discussion` |
-| DS-ST60 | X-DUP | test material in cases `deslop-pers-reproducibility-essay` |
+| DS-ST60 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-ST61 | BOTH | test material; no case that uses its examples survived the case ablation |
-| DS-ST62 | BOTH | test material in cases `deslop-en-pers-newsletter-api`, `deslop-en-pers-pipelines` |
+| DS-ST62 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-ST63 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-ST64 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-P01 | X-DUP | test material in cases `deslop-en-pers-newsletter-api`, `deslop-en-pers-pipelines`, `deslop-en-tech-outbox-blog`, `deslop-en-tech-reply-issue` |
+| DS-P01 | X-DUP | test material in cases `deslop-en-tech-outbox-blog`, `deslop-en-tech-reply-issue` |
 | DS-P02 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-P03 | X-DUP | test material in cases `deslop-en-tech-discussion`, `deslop-en-tech-outbox-blog`, `deslop-en-tech-readme`, `deslop-pers-reproducibility-essay` |
+| DS-P03 | X-DUP | test material in cases `deslop-en-tech-discussion`, `deslop-en-tech-outbox-blog`, `deslop-en-tech-readme` |
 | DS-P04 | X-DUP | test material in cases `deslop-en-tech-cover-letter`, `deslop-en-tech-readme`, `deslop-sci-grant-aims` |
-| DS-P05 | EN | test material in cases `deslop-en-pers-travel-post`, `deslop-en-tech-discussion`, `deslop-en-tech-readme`, `deslop-sci-grant-aims` |
+| DS-P05 | EN | test material in cases `deslop-en-tech-discussion`, `deslop-en-tech-readme`, `deslop-sci-grant-aims` |
 | DS-P06 | X-DUP | test material in cases `deslop-en-tech-abstract` |
-| DS-P07 | X-DUP | test material in cases `deslop-en-pers-travel-post`, `deslop-en-tech-readme`, `deslop-pers-reproducibility-essay` |
+| DS-P07 | X-DUP | test material in cases `deslop-en-tech-readme` |
 | DS-P08 | X-DUP | test material in cases `deslop-en-tech-abstract` |
-| DS-P09 | X-DUP | test material in cases `deslop-en-tech-cover-letter`, `deslop-en-tech-discussion`, `deslop-en-tech-outbox-blog`, `deslop-en-tech-reply-issue`, `deslop-pers-reproducibility-essay` |
+| DS-P09 | X-DUP | test material in cases `deslop-en-tech-cover-letter`, `deslop-en-tech-discussion`, `deslop-en-tech-outbox-blog`, `deslop-en-tech-reply-issue` |
 | DS-P10 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-P11 | X-DUP | test material in cases `deslop-en-pers-newsletter-api`, `deslop-en-pers-pipelines`, `deslop-pers-reproducibility-essay` |
+| DS-P11 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-P12 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-P13 | BOTH | test material in cases `deslop-en-pers-newsletter-api`, `deslop-pers-reproducibility-essay` |
-| DS-P14 | X-DUP | test material in cases `deslop-en-pers-pipelines`, `deslop-en-tech-outbox-blog` |
-| DS-P15 | X-DUP | test material in cases `deslop-en-pers-newsletter-api`, `deslop-en-pers-pipelines`, `deslop-en-pers-travel-post` |
+| DS-P13 | BOTH | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-P14 | X-DUP | test material in cases `deslop-en-tech-outbox-blog` |
+| DS-P15 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-P16 | X-DUP | test material in cases `deslop-en-tech-readme`, `deslop-sci-grant-aims` |
 | DS-EX01 | X-DUP | test material; no case that uses its examples survived the case ablation |
 | DS-EX02 | X-DUP | test material in cases `deslop-en-tech-cover-letter` |
 | DS-EX03 | X-DUP | test material in cases `deslop-sci-grant-aims` |
 | DS-EX04 | X-DUP | test material in cases `deslop-en-tech-discussion` |
-| DS-EX05 | X-DUP | test material in cases `deslop-en-pers-pipelines` |
+| DS-EX05 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-EX06 | X-DUP | test material in cases `deslop-en-tech-abstract` |
-| DS-EX07 | X-DUP | test material in cases `deslop-en-pers-pipelines` |
+| DS-EX07 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-EX08 | X-DUP | test material in cases `deslop-en-tech-discussion` |
-| DS-EX09 | X-DUP | test material in cases `deslop-pers-reproducibility-essay` |
-| DS-EX10 | X-DUP | test material in cases `deslop-en-pers-newsletter-api` |
+| DS-EX09 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
+| DS-EX10 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-EX11 | X-DUP | test material in cases `deslop-sci-grant-aims` |
 | DS-EX12 | X-DUP | test material; no case that uses its examples survived the case ablation |
-| DS-EX13 | X-DUP | test material in cases `deslop-pers-reproducibility-essay` |
+| DS-EX13 | X-DUP | test material; its personal-writing cases were removed with `writing-personal` |
 | DS-EX14 | X-DUP | test material in cases `deslop-en-tech-discussion` |
 | DS-EX15 | X-DUP | test material; no case that uses its examples survived the case ablation |

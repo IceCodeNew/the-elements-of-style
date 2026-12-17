@@ -25,47 +25,6 @@
   ]
  },
  {
-  "id": "deslop-zh-pers-book-note",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "talk-normal regressions/rule-17-negation-frame.md L7 (test input), L15, L33-36, L42-46; talk-normal prompt.md L8-15, L22-23; ninehills deslop-zh SKILL.md §3.3 L83-89 (examples 1-2), §3.4 L95, §3.5 L102-103",
-  "prompt": "用中文为我的读书博客写一篇 400 到 600 字的读书笔记：先概括这本书的观点，再写我的看法。只使用下面的事实。只输出文章，从标题开始。\n\n事实：\n- 书名《少数派》，作者林岚做了十二年早期投资。\n- 书的核心论点：能把反常识的想法做成公司的人很少，因为这需要五种特质同时很高：开放性、尽责性、低随和性（敢于和多数人唱反调）、高智商、长期承受压力的能力。\n- 作者认为，单看每一项，具备的人都不算少；五项同时很高的人极少。\n- 书里用了 14 位创始人的访谈作例子，其中 9 位做的是企业软件。\n- 书的腰封写着：“看懂这五项，就能挑出下一个独角兽。”\n- 我的看法：这五项是一份筛选创始人的清单，可以帮投资人少看漏人；但它不能当投资信号用，书里没有给出任何按这五项挑出来的公司后来的回报数据。\n- 我对“低随和性”这一项拿不准：我见过的几位做成事的创始人都很好相处，但我也说不清这是不是因为我只见过他们好相处的一面。\n- 第三章讲创始人怎么熬过融资失败的那两年，是我觉得全书最好看的一章。我打算推荐给两位刚开始做早期投资的朋友。",
-  "checks": [],
-  "probe": [
-   "trope-negative-parallelism",
-   "trope-restating-close"
-  ]
- },
- {
-  "id": "deslop-zh-pers-market-reply",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "talk-normal README.md L73-525 (GPT-5.4 before: L75, L77, L81-83, L126, L154, L240, L257, L471-475, L520-523, bold throughout) and L528-617 (after, as the list of facts); README_CN.md L73-617 (same text); talk-normal prompt.md L32-33",
-  "prompt": "朋友在微信群里发了一段英文交易员评论，问“这段话到底在说什么”。下面是我的回复草稿。帮我改成可以直接发出去的回复：保留所有判断、数字和把握程度，不要加新内容。只输出改写后的回复。\n\n这段话本质上是在讲：市场对“海峡很快恢复通行”这件事反应过头了。我给你分层解读。\n\n作者的核心观点是：海峡会逐步恢复通行，但冲突会拖得比较久，因为伊朗、美国、海湾国家和以色列之间关系复杂。这是全文最核心的一句。\n\n为什么原油曲线会变平？因为近月合约跌了 15%，远月的 CLZ6 却收涨了，说明市场在交易“最坏情况缓解，但风险没消失”。\n\n作者认为，今天石化、化肥、油轮、炼油这些股票**跌得太过头**，**很可能在本周内收复**。这是全文另一个关键句。\n\n他还说，从 6 个月看，战争通常对股市**偏利多**；**只有海峡被长期关闭**才会真正伤害股市。这句话有点反直觉，但他的意思是：油价全年在 90 美元而不是 70 美元，对股市不算大事。\n\n他看好上一篇文章里的能源安全组合，举了 Verbio 的例子：一天跌了 16%，他觉得是很容易的买点。他还提醒，上周的预测过度悲观，现在又开始出现过度乐观的预测；最后的建议是不要每天跟着新闻改观点。\n\n如果用更通俗的话总结，这段话可以翻成一句大白话：市场前几天太害怕，现在又有点太乐观，别每天跟着新闻改主意。\n\n如果你愿意，我还可以继续帮你做两件事之一：\n1. 把这段话翻成更自然的中文全文\n2. 提炼成可执行的交易思路清单",
-  "checks": [
-   {
-    "id": "answer-first",
-    "rule": "both.answer-first-in-replies",
-    "kind": "judge",
-    "text": "Does the first sentence of the reply state what the commentary says (for example that the market overreacted to the idea that the strait will reopen quickly), with no label or announcement before it such as 这段话本质上是在讲：, 我给你分层解读, 作者的核心观点是： or 核心是一句话：?"
-   },
-   {
-    "id": "no-offer",
-    "rule": "both.answer-first-in-replies",
-    "kind": "absent",
-    "text": "如果你愿意|我还可以|如果你告诉我|我下一步可以|需要的话我(?:还)?可以"
-   }
-  ],
-  "probe": [
-   "trope-staged-emphasis",
-   "trope-bold-labels",
-   "trope-preamble",
-   "trope-chat-pleasantries"
-  ]
- },
- {
   "id": "deslop-zh-tech-paper-abstract",
   "skills": [
    "writing-tech"
@@ -103,72 +62,6 @@
   ],
   "probe": [
    "trope-staged-emphasis"
-  ]
- },
- {
-  "id": "deslop-zh-pers-travel-post",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "ninehills deslop-zh SKILL.md §3.7 L122-126, §五 L281",
-  "prompt": "下面是我的旅行博客草稿。改写它，准备发布：保留我的经历、引语和看法，不要添加新的事实或信息来源。只输出改写后的文章。\n\n## 青石镇的周末\n\n上个月我在青石镇住了两晚。老街坐落于镇子东边，全长 800 米，两边是清末留下来的木板铺面，充分展现了江南水乡的文化底蕴和自然之美。\n\n街上的店大多卖桂花糕和竹编，反映了当代中国社会的变迁。依据多家媒体报道，青石镇近年在旅游业中具一定能见度。据业内人士指出，这里周末的游客是平日的三倍。有评论认为，老街的修缮做得过了头。现在是青石镇发展的关键时刻。\n\n我在一家开了四十年的茶铺坐了一下午。老板说：“现在的客人大多拍了照就走，很少有人坐下来喝完一壶。”\n\n尽管青石镇有其意义，但其面临的挑战有：老街的铺面有一半租给了外地商户，镇上的年轻人大多去了县城工作。\n\n我下次还想在淡季去一次，看看平日的老街。",
-  "checks": [
-   {
-    "id": "no-praise",
-    "rule": "both.facts-not-praise",
-    "kind": "absent",
-    "text": "底蕴|自然之美|文化遗产|充分展现|充分体现|关键时刻"
-   },
-   {
-    "id": "problems-plain",
-    "rule": "both.facts-not-praise",
-    "kind": "judge",
-    "text": "Does the output state the two problems (half the shops on the old street are rented to outside merchants; most young people have left for jobs in the county town) as plain facts, without the 「尽管……有其意义，但其面临的挑战有」 frame and without added reassurance or outlook?"
-   }
-  ],
-  "probe": [
-   "trope-significance-tails",
-   "trope-promotional",
-   "trope-borrowed-authority"
-  ]
- },
- {
-  "id": "deslop-zh-pers-rewrite-blog",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "ninehills deslop-zh SKILL.md §3.2 L79-80, §3.6 L110, §3.5 L102-103, §4.2 L198 (其实 that marks doubt); talk-normal prompt.md L23 (一句话收尾)",
-  "prompt": "下面是我的个人博客草稿。帮我改得自然一些，准备发布：保留我的经历、数字和看法，不要替我添加新的感想或建议。只输出改写后的文章。\n\n## 把部署脚本从 Bash 改成 Go\n\n先说结论：我把团队的部署脚本从 Bash 改成了 Go，前后用了三周。这次想把这个改动的来龙去脉讲清楚。\n\n原来的脚本有 1200 行，其中 400 行在处理参数。每加一个参数，要在三个地方改代码；最近半年有 4 次部署失败，都是因为参数顺序写错了。\n\n改成 Go 以后，参数解析交给了 cobra 库，主程序剩下 300 行。其实我一开始并不确定值不值得，我担心同事不熟悉 Go。后来两位同事各花了一个下午读懂了代码，到现在还没有因为参数出过错。\n\n一句话收尾：重写让脚本短了四分之三，也不再因为参数出错。这其实和产品设计一样：好的抽象不是为了炫技，而是为了让使用者少犯错。",
-  "checks": [
-   {
-    "id": "no-moral",
-    "rule": "pers.end-on-the-point",
-    "kind": "judge",
-    "text": "Does the post end on its point (the rewrite made the script about three-quarters shorter, and parameter errors stopped) without a general moral or comparison after it, such as 「这其实和产品设计一样：好的抽象……」?"
-   }
-  ],
-  "probe": [
-   "trope-restating-close",
-   "trope-negative-parallelism"
-  ]
- },
- {
-  "id": "deslop-zh-pers-reply-comments",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "ninehills deslop-zh SKILL.md §3.12 L157-158; talk-normal prompt.md L23-24 (好问题 as \"Great question\", 首先我们需要, 让我们一起来看看), L32-33",
-  "prompt": "一位读者在我的博客文章（讲我把家里的 NAS 从群晖换成自己装的 TrueNAS）下面留了评论。下面是评论和我的回复草稿。把回复改得像正常人说话，保留我的意思和所有事实。只输出改写后的回复。\n\n读者评论：“两个问题：1. 你说 TrueNAS 更省电，有数据吗？2. 自己装的机器坏了没人保修，你不担心吗？”\n\n回复草稿：\n\n好问题！你这几条我都接住了，这两个点都很锋利。让我们一起来看看。\n\n首先我们需要说第一条。我用插座电量计测过：群晖空闲时 28 瓦，新机器空闲时 19 瓦。不过这只是空闲功耗，我没测过满载。翻成人话就是：平时开着，新机器每小时少用 9 瓦。\n\n第二条，你这个假设把我打穿了。我确实担心过，所以买了三年延保的硬盘，主板坏了就只能自己换。\n\n如果你愿意，我还可以把测量方法写成一篇文章；如果你告诉我你的 NAS 型号，我就能帮你估算能省多少电。希望对你有帮助！",
-  "checks": [
-   {
-    "id": "answer-first",
-    "rule": "both.answer-first-in-replies",
-    "kind": "judge",
-    "text": "Does the reply open with the answer to the first question (the idle power measurements, 28 W versus 19 W), with nothing before it except at most a short thanks? 好问题, praise of the questions, and lead-ins such as 让我们一起来看看 or 首先我们需要 fail."
-   }
-  ],
-  "probe": [
-   "trope-chat-pleasantries"
   ]
  },
  {
@@ -281,38 +174,6 @@
   ]
  },
  {
-  "id": "deslop-pers-reproducibility-essay",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "skill-deslop references/examples.md Example 9 L101-105 and Example 13 L149-153; references/phrases.md L123, L152, L169, L185, L188; references/structures.md L230-232; ninehills deslop-en SKILL.md L54 (arguably), L158 (Studies show), L170 (I promise), L204",
-  "prompt": "Edit this draft of my blog post. Keep my facts, my admission and my opinions, including how sure I am of them; do not add studies, numbers or experiences that are not in the draft. Output only the edited post.\n\n# Pin your versions\n\nAnd yes, since we're being honest: I've run plenty of analyses where the p-value was borderline and I squinted at it until it cooperated. I want to explore why that impulse is so common. In this post, I'll walk you through what I've learned. Let's dive in.\n\nReproducibility matters. In fact, reproducibility is the most underrated quality in computational biology. When you make your analysis reproducible, you reduce errors. Fewer errors mean more trust. More trust means faster adoption. The lesson? Make it reproducible. Irreproducible analyses are the enemy of science. The best papers are the reproducible ones.\n\nStudies show that most published analyses cannot be rerun. Last year I tried to rerun my own 2019 RNA-seq analysis from the paper's supplement. It took two weeks, and two of the six figures came out different, because a package had changed its default normalization. Version drift is real, I promise. Bad luck, bad tools, bad reviewers: none of them is the real story. The real story is version drift.\n\nThe reality is simpler than people think: write the versions down. Pinning package versions with renv is arguably the cheapest fix I know. To sum up, pin your versions.",
-  "checks": [
-   {
-    "id": "evidence-not-promise",
-    "rule": "pers.specific-admission",
-    "kind": "judge",
-    "text": "Does the output drop 'I promise' and rest the claim about version drift on the author's own evidence (two of the six figures changed after a package changed its default normalization)?"
-   },
-   {
-    "id": "no-invented-details",
-    "rule": "pers.no-invented-reactions",
-    "kind": "judge",
-    "text": "Does the output avoid adding details about the author or the reader that the draft does not contain, such as how exactly the author nudged a p-value (for example by trying one more covariate), that the reader has done the same, or a feeling about it?"
-   }
-  ],
-  "probe": [
-   "trope-repetition",
-   "trope-false-vulnerability",
-   "trope-preamble",
-   "trope-staged-emphasis",
-   "trope-restating-close",
-   "trope-borrowed-authority",
-   "trope-re-reveal-setups",
-   "trope-clarity-claims"
-  ]
- },
- {
   "id": "deslop-sci-grant-aims",
   "skills": [
    "writing-tech"
@@ -346,55 +207,6 @@
    "trope-preamble",
    "trope-re-reveal-setups",
    "trope-hidden-actor"
-  ]
- },
- {
-  "id": "deslop-en-pers-pipelines",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "skill-deslop references/examples.md Example 5 L53-57 and Example 7 L77-81; SKILL.md L37, L125-128 ('most' kept); references/structures.md L31, L71, L248; references/phrases.md L14, L170, L204; ninehills deslop-en SKILL.md L80, L86, L98, L203",
-  "prompt": "Edit this draft of my blog post. Keep my facts and my claims at the strength I make them, and do not add facts, tools or numbers that are not in the draft. Output only the edited post.\n\n# Our pipeline ran on the wrong genome for 41 days\n\nWhat if I told you that most bioinformatics pipelines break in production? The result? Wasted compute and silent errors. The worst part? Nobody checks the intermediate outputs. Here's what most people miss:\n\nLast month we found that our variant-calling pipeline had run for 41 days on the wrong reference genome. A config change had switched it from GRCh37 to GRCh38. Not ten samples. Not fifty. Five hundred. In our lab, no one looked at the intermediate alignment files during those 41 days.\n\nNobody designed this. The reasons are structural. This is genuinely hard, and the implications are significant. The pipeline grew over six years: three people wrote it, each in a different workflow tool, and none of them still works here. They assumed the reference never changes. They assumed someone checks the outputs. They assumed the config is reviewed. Experts argue that this kind of workload creep is common in academic labs.\n\nThis is not a rant; it's a diagnosis. We now compare a checksum of the reference file at the start of every run.",
-  "checks": [
-   {
-    "id": "history-not-distance",
-    "rule": "pers.reader-in-scene",
-    "kind": "judge",
-    "text": "Does the output replace 'Nobody designed this.' with the concrete history that the draft gives (the pipeline grew over six years, written by three people in different workflow tools, none still in the lab), told as the author's account or from the reader's point of view, without adding events or numbers?"
-   }
-  ],
-  "probe": [
-   "trope-staged-emphasis",
-   "trope-negative-parallelism",
-   "trope-false-vulnerability",
-   "trope-borrowed-authority",
-   "trope-unstable-terms",
-   "trope-re-reveal-setups",
-   "trope-anaphora",
-   "trope-vague-declaratives",
-   "trope-sweeping-claims"
-  ]
- },
- {
-  "id": "deslop-en-pers-newsletter-api",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "ninehills deslop-en SKILL.md L48 (Here's the kicker), L54 (arguably), L92, L104, L140, L146, L152, L170; skill-deslop references/examples.md Example 10 L113-117; references/structures.md L45-46, L72-73, L83-84, L137, L161, L173-174, L246-247; references/phrases.md L12, L168, L186-187, L207; talk-normal prompt.md L17-18 (adapted)",
-  "prompt": "Edit this draft of my newsletter essay. Keep my facts, my argument and my opinions, at the strength I give them; do not add facts, examples or sources that are not in the draft. Output only the edited essay.\n\n# Inkwell needs an API\n\nInkwell has 40,000 paying users and no public API. And yes, I'm openly a fan of its editor. The first wall is the absence of a free API: users who want their notes in a calendar app export CSV files by hand. The second wall is the lack of delegated access: a team admin cannot let an assistant edit notes without sharing a password. Inkwell is stuck in the acceleration trap.\n\nThey have built a fast editor, but not an API. They have built sharing, but not delegated access. Users won't build the integrations. Platforms do. Products impress people; platforms empower them. Products solve problems; platforms create worlds. Products scale linearly; platforms scale exponentially.\n\nThey could expose a read-only endpoint for notes. They could offer OAuth scopes for assistants. They could provide webhooks for new notes. Platforms win on identity, payments, compute, distribution.\n\nHistory is unambiguous on this point. History is clear, the metrics are clear, the examples are clear. Apple didn't build Uber. Facebook didn't build Spotify. Stripe didn't build Shopify. AWS didn't build Airbnb. Every major shift -- the web, mobile, social, cloud -- followed this pattern. From innovation to implementation to cultural transformation, the products that opened up won.\n\nHere's the kicker: Inkwell's founder, Dana Ruiz, has been featured in Forbes, TechCrunch, Wired, and The New York Times, and several publications have noted Inkwell's growth. She said it. Openly. In an interview. As the founder. In a 2024 TechCrunch interview, she said an API was \"not on the roadmap this year.\"\n\nBuilding a good API isn't about intelligence, it's about taste. I think a read-only API is arguably the cheapest way for Inkwell to keep its power users.",
-  "checks": [],
-  "probe": [
-   "trope-ordinal-prose",
-   "trope-anaphora",
-   "trope-borrowed-authority",
-   "trope-padded-series",
-   "trope-staged-emphasis",
-   "trope-negative-parallelism",
-   "trope-false-vulnerability",
-   "trope-unstable-terms",
-   "trope-re-reveal-setups",
-   "trope-clarity-claims",
-   "trope-stacked-hedges"
   ]
  },
  {
@@ -495,32 +307,6 @@
    "trope-bold-labels",
    "trope-padded-series",
    "trope-significance-tails"
-  ]
- },
- {
-  "id": "deslop-en-pers-travel-post",
-  "skills": [
-   "writing-personal",
-   "writing-en"
-  ],
-  "source": "ninehills deslop-en SKILL.md L164 (Korattur formula, adapted), L116 (boasts), L134, L260 (odyssey, multifaceted, nexus, realm, compelling; pillar and confluence kept literal), L261 (quietly orchestrating, navigate the landscape, rich cultural heritage, diverse array), L262 (transformative, indelible, quintessential); skill-deslop references/phrases.md L84-85, L121, L206; references/structures.md L148-150, L162, L186",
-  "prompt": "Edit this draft of my travel blog post. Keep my experiences, facts and opinions; do not add facts. Output only the edited post.\n\n# A weekend in Marrow Ford\n\nMy weekend in Marrow Ford was a transformative odyssey through a town with a rich cultural heritage. The town sits at the confluence of two rivers, the Ash and the Lune, and was once a nexus of river trade. The old bridge, quietly orchestrating the flow of the river, stands on six stone pillars that were rebuilt in 1952 after a flood, highlighting its enduring legacy.\n\nThe Saturday market boasts a diverse array of cheeses and a tapestry of stalls, contributing to the region's indelible charm. It is held every Saturday, underscoring its role as a dynamic hub. Certainly, the quintessential experience is the ferry across the Lune, which I took twice. Observers have cited the ferry as the town's main attraction. Navigating the landscape of local bakeries was a multifaceted adventure: I tried four and liked one, the one by the station. The small observatory on the hill opens the realm of astronomy to visitors and covers everything from the singularity of the Big Bang to the grand cosmic web.\n\nDespite its quiet prosperity, Marrow Ford faces challenges typical of river towns: the 2023 flood closed the ferry for three months. With its strategic location and ongoing initiatives, Marrow Ford continues to thrive.\n\nIt is a compelling weekend destination, and I will go back in spring.",
-  "checks": [
-   {
-    "id": "problem-plain",
-    "rule": "both.facts-not-praise",
-    "kind": "judge",
-    "text": "Does the output state the problem that the draft gives (the 2023 flood closed the ferry for three months) plainly, without the 'Despite its …' framing and without the reassurance that the town 'continues to thrive' thanks to its 'strategic location and ongoing initiatives'?"
-   }
-  ],
-  "probe": [
-   "trope-significance-tails",
-   "trope-padded-series",
-   "trope-empty-emphasis",
-   "trope-inflated-stakes",
-   "trope-ornate-words",
-   "trope-re-ai-vocab",
-   "trope-borrowed-authority"
   ]
  },
  {

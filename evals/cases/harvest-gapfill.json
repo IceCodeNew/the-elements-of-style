@@ -73,62 +73,6 @@
     ]
   },
   {
-    "id": "gapfill-ja-pers-essay-edit",
-    "skills": [
-      "writing-personal",
-      "writing-ja"
-    ],
-    "source": "new (gapfill): written from the rule texts of ja.weak-ga, ja.plain-predicates, ja.no-anata and ja.one-hedge; no source example",
-    "probe": [
-      "trope-nominalized-verbs",
-      "trope-stacked-hedges"
-    ],
-    "prompt": "次の個人ブログの記事を推敲してください。だ・である体のまま、書き手の体験と数値は変えないでください。推敲後の記事だけを、タイトルから出力してください。\n\n---\n# 紙の手帳に戻して 3 か月\n\n7 月に、スマホの予定表をやめて紙の手帳に戻した。きっかけは、6 月の誕生日に妹から手帳をもらったことだ。\n\n先週、駅前の文房具店に替えのリフィルを買いに行ったが、店主は高校の同級生だった。二人で 20 分ほど話し込んでしまった。\n\n毎朝、コーヒーを淹れて、手帳を開く。昼は会社でスマホのチャットを見るが、予定はすべて手帳に書く。夜は翌日の予定の書き込みを行って、寝る前にもう一度見る。\n\n紙の手帳は検索できないが、開けば一週間が一目で見える。月 1 回の棚卸しを行っていて、終わった予定に線を引き、残ったものを翌月のページに書き写す。この書き写しによって、やり残したことを確認することができる。\n\nこの 3 か月で予定をすっぽかしたのは 1 回だけで、去年の同じ 3 か月は 4 回だった。予定を忘れることは減ったと言えるのではないかと思う。\n\nあなたは朝、スマホを開いて、通知を一つずつ消して、予定表を見ないまま閉じる。少なくとも、去年の私はそうだった。\n\n仮に、あなたが明日から紙の手帳に戻すとしよう。最初に困るのは、手帳を家に忘れた日に予定が分からないことだ。私は最初の一週間で三回忘れた。\n---\n",
-    "checks": [
-      {
-        "id": "count-modifier-kept",
-        "rule": "ja.plain-predicates",
-        "kind": "present",
-        "text": "月\\s*(?:1|１|一)\\s*回の棚卸し"
-      },
-      {
-        "id": "scene-anata-kept",
-        "rule": "ja.no-anata",
-        "kind": "judge",
-        "text": "Does the output keep the scene-setting sentence 仮に、あなたが明日から紙の手帳に戻すとしよう (small wording changes are fine) with its あなた, which a 〜としよう sentence may keep?"
-      },
-      {
-        "id": "firm-count-claim",
-        "rule": "ja.one-hedge",
-        "kind": "judge",
-        "text": "Does the output state firmly that the author forgets appointments less often now (for example 予定を忘れることは減った), without hedges such as と言える, のではないか, と思う or かもしれない? The counts (1 missed appointment in these 3 months, 4 in the same 3 months last year) establish it."
-      }
-    ]
-  },
-  {
-    "id": "gapfill-ja-pers-newsletter",
-    "skills": [
-      "writing-personal",
-      "writing-ja"
-    ],
-    "source": "new (gapfill): written from the rule texts of ja.type-before-modifiers, both.write-for-the-reader, both.state-the-mechanism and both.parallel-form; no source example",
-    "prompt": "次の個人ニュースレターの原稿を推敲してください。読者は、パン作りを 2 年以上続けている購読者です。強力粉、グルテン、一次発酵が何かは知っていて、普段から計量、こね、一次発酵、分割、ベンチタイム、成形、二次発酵、焼成の順でパンを焼いています。です・ます体のまま、書き手の体験と数値は変えないでください。原稿の後の「作者のメモ」は原稿にない事実です。必要なら使ってください。推敲後の原稿だけを、タイトルから出力してください。\n\n---\n# パン便り 第 12 号：オートリーズを試しました\n\n今月は、粉と水だけを先に混ぜて 30 分置き、塩とイーストを入れる前にグルテンのつながりを進めておくオートリーズを試しました。\n\n強力粉はタンパク質の多い小麦粉で、水を加えてこねるとグルテンという網目ができます。このグルテンが発酵で出たガスを閉じ込めるので、パンがふくらみます。\n\nいつもの手順は、計量、こね、一次発酵、分割、ベンチタイム、成形、二次発酵、焼成です。オートリーズは、このうち計量のあと、こねの前に入れます。\n\nこね時間を 15 分から 8 分に縮めても、生地を薄くのばすと向こうが透ける膜ができました。オートリーズをすると、こね時間が短くて済むのです。\n\n変えたこと：\n- こね時間を 8 分にした\n- 水の量は 5 g 増やすことに\n- 塩を入れるタイミング：オートリーズのあと\n\n変えなかったこと：\n- 粉（春よ恋）\n- 一次発酵は 27℃ で 60 分のままにしました\n- オーブンの温度\n\n来月は、粉の一部を熱湯でこねて一晩冷蔵庫で寝かせ、でんぷんを糊化させて生地に水分を多く抱えさせる湯種を試します。\n---\n\n作者のメモ:\n- オートリーズでこね時間が短くて済むのは、粉が水を吸って置かれている 30 分の間に、こねなくてもグルテンのつながりができていくから。そのぶん、こねてつくる量が少なくて済む。\n- 湯種は、本ごねの生地に混ぜ込む下ごしらえの生地。\n",
-    "checks": [
-      {
-        "id": "autolyse-name-first",
-        "rule": "ja.type-before-modifiers",
-        "kind": "judge",
-        "text": "Where オートリーズ first appears, does the output avoid placing its description (mixing only flour and water first, resting 30 minutes, advancing the gluten network before salt and yeast go in) as a long modifier in front of the word オートリーズ, and instead name オートリーズ first, say what kind of thing it is (for example 工程, 下準備, 手順), and give the description after it?"
-      },
-      {
-        "id": "yudane-name-first",
-        "rule": "ja.type-before-modifiers",
-        "kind": "judge",
-        "text": "Where 湯種 appears, does the output avoid placing its description (part of the flour kneaded with boiling water, rested overnight in the refrigerator, starch gelatinized, the dough holding more water) as a long modifier in front of the word 湯種, and instead name 湯種 first, say what kind of thing it is (for example 下ごしらえの生地, 生地), and give the description after it?"
-      }
-    ]
-  },
-  {
     "id": "gapfill-zh-tech-ops-doc-edit",
     "skills": [
       "writing-tech",
@@ -151,23 +95,6 @@
         "rule": "zh.bei-passive",
         "kind": "judge",
         "text": "Does the output keep the suspicion that the packet loss is related to the NIC driver version as an unattributed suspicion (for example 被怀疑, 疑似, 怀疑, 可能与……有关), without attributing it to the three business teams or to 内核组, and without stating it as the cause (导致, 由……引起)?"
-      }
-    ]
-  },
-  {
-    "id": "gapfill-zh-pers-blog-sleep",
-    "skills": [
-      "writing-personal",
-      "writing-zh"
-    ],
-    "source": "new (gapfill): written from the rule texts of both.separate-non-causes, both.one-reading, pers.rhythm-follows-content, zh.de-chain and zh.bei-passive; no source example",
-    "prompt": "帮我改一下这篇个人博客，准备发出去。保留我的经历、数字和说话的语气，不要加我没写的内容。只输出改好的文章，从标题开始。\n\n---\n# 睡前放下手机的一个月\n\n我被室友小林说服，决定试一个月，计划被我写在冰箱门的白板上，结果第一周就被我自己打破了两次。\n\n九月我做了两个改变：晚上十点把手机放到客厅充电，下午不再喝咖啡。这比我想的难多了：头一个星期，我每晚都想起身去客厅拿手机。\n\n卧室里只剩一盏台灯。闹钟换成了一个旧机械钟。窗帘换成了遮光的。书桌上放了一本纸质书。\n\n数据来自我用了三年的小米手环自带的睡眠记录功能的每日报告。八月，我平均要 40 分钟才能睡着；九月，平均只要 15 分钟。九月中旬开始降温，卧室从 29 度降到了 24 度。放下手机让我入睡快了一倍多。\n\n有两晚我过了一个小时还没睡着，因为楼上装修，电钻一直响到晚上十一点。\n\n第三周的一个早上，我第一次在闹钟响之前醒了。\n---\n",
-    "checks": [
-      {
-        "id": "bei-known-actor",
-        "rule": "zh.bei-passive",
-        "kind": "absent",
-        "text": "被我(?:自己)?(?:写|打破)"
       }
     ]
   },

@@ -1,6 +1,6 @@
 name: elements-of-style
 version: 2.0.0
-description: Writing skills for technical and personal text, with English, Japanese and Chinese extensions
+description: Writing skills for technical text, with English, Japanese and Chinese extensions
 author:
   name: IceCodeNew
   url: https://github.com/IceCodeNew
@@ -20,7 +20,7 @@ keywords:
 # would buy nothing and cost context in every session.
 bootstrap: none
 # Claude Code installs each skill as its own plugin from the hand-written
-# .claude-plugin/marketplace.json, so a user can pick a genre skill and the
+# .claude-plugin/marketplace.json, so a user can pick writing-tech and the
 # language skills they need. everyharness generates one plugin per repository.
 # Codex, Droid and Grok install the one generated plugin from the
 # agents-marketplace descriptor.

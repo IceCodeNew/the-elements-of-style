@@ -1,6 +1,6 @@
 # Writing skills for coding agents
 
-Five agent skills that make a coding agent write better technical and personal text in English, Japanese and Chinese. Every rule in them stayed only after an ablation test showed that it improves what the model writes.
+Four agent skills that make a coding agent write better technical text in English, Japanese and Chinese. Every rule in them stayed only after an ablation test showed that it improves what the model writes.
 
 This repository is a fork of [obra/the-elements-of-style](https://github.com/obra/the-elements-of-style). It merges rules from Strunk's *The Elements of Style*, ASD-STE100 Simplified Technical English and op7418/Humanizer-zh and its upstreams. It also adapts k16shikano's Japanese technical-writing norms and Fenng's Chinese technical-writing style. The anti-pattern catalog of tropes.fyi serves as test material.
 
@@ -9,12 +9,11 @@ This repository is a fork of [obra/the-elements-of-style](https://github.com/obr
 | Skill | Use it for | Rules |
 |---|---|---|
 | `writing-tech` | Technical text in any language: documentation, READMEs, runbooks, code comments, commit messages, PR descriptions, error and log text, postmortems | 34 |
-| `writing-personal` | Personal text in any language: blog posts, essays, newsletters, social posts, replies | 14 |
 | `writing-en` | Rules that hold only for English | 7 |
 | `writing-ja` | Rules that hold only for Japanese | 10 |
 | `writing-zh` | Rules that hold only for Chinese | 9 |
 
-Install one genre skill, `writing-tech` or `writing-personal`, and the language skills for the languages you write in. The genre skills hold the rules that apply in every language. The language skills hold only the rules that depend on their language.
+Install `writing-tech` and the language skills for the languages you write in. `writing-tech` holds the rules that apply in every language. The language skills hold only the rules that depend on their language.
 
 ## Install
 
@@ -30,7 +29,7 @@ Add the marketplace, then install the plugins you need:
 
 ### Codex
 
-Add the marketplace, then install the plugin. It holds all five skills:
+Add the marketplace, then install the plugin. It holds all four skills:
 
 ```
 codex plugin marketplace add IceCodeNew/the-elements-of-style
@@ -47,9 +46,9 @@ openskills sync -y
 npx skills add IceCodeNew/the-elements-of-style --skill writing-tech
 ```
 
-### All five skills, for other harnesses
+### All four skills, for other harnesses
 
-The install docs below come from [everyharness](https://github.com/prime-radiant-inc/everyharness). They install all five skills as one plugin; each skill's description tells the agent when to use it.
+The install docs below come from [everyharness](https://github.com/prime-radiant-inc/everyharness). They install all four skills as one plugin; each skill's description tells the agent when to use it.
 
 <!-- everyharness:install:start -->
 

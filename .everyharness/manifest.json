@@ -6,22 +6,22 @@
       "sha256": "d07f73b8110bec7921beb4c2245658c10a063b1043aba3ca5cae4676dce4c48b"
     },
     ".codex-plugin/plugin.json": {
-      "sha256": "8833ee359f1390253a0b420267321b1465a8a63b454ab11ec23ccc881d6cc05f"
+      "sha256": "7e79fc5600d4ac2244f12288c8433ee95c951618d01d3d2539ea9557ac5b1a10"
     },
     ".cursor-plugin/plugin.json": {
-      "sha256": "4e159fecb569ed281ff89bcd08494ffdcfcfd10d1580da5966a873ff9951692e"
+      "sha256": "fb8bde48d0f10e79362fe986b17e63fb2a9239d024882505c13f0e9aabef3f83"
     },
     ".devin-plugin/plugin.json": {
-      "sha256": "bf6cea5ece66e6acd800ad584d172657d7bdd6cff2306428a6fb6c6f5f3134c4"
+      "sha256": "dd9a775b8176fdf965febb7abfdb9c4f250abf187c74feb6f08d7cff346ba7de"
     },
     ".hermes-plugin/__init__.py": {
       "sha256": "881d5c871533030533ee6103e981854f8a2b4195f2f03346398c1c44af2667f3"
     },
     ".hermes-plugin/plugin.yaml": {
-      "sha256": "5124142e8ed54256327178c47180f878d6d375a2701e368049e09847ae314199"
+      "sha256": "ac00165738b3cc25eab0c2ed62e9f6a606fa7f90a53d92a3352f157f2410d751"
     },
     ".kimi-plugin/plugin.json": {
-      "sha256": "d92c5e49f3d2ae648b35aa29768cff52bb174056ac4bbda6ed8b594c1e8cb7f2"
+      "sha256": "6a0baa406a3e199fe2c8e5ac4741c7ec8d5dccdbf68db86945b7227dca908f30"
     },
     ".opencode/plugins/elements-of-style.js": {
       "sha256": "0689ddbbb8d2d62e880bb91169277a2a1af04d31cd32d3bbadf2b2a8f001631c"
@@ -66,13 +66,13 @@
       "sha256": "6e7f146b0858b0bc6782796bdf27d1680cfe7d344d6b273daef140356c6cb524"
     },
     "gemini-extension.json": {
-      "sha256": "933eeacf0196b8dbbd0481b77f835689ccdede0a215940baa87e05b1e66d90a1"
+      "sha256": "30d6a0b9a40ec2a0848f5fd1774db8e9a4fcbe8af23799cb1485e835c0a66138"
     },
     "package.json": {
-      "sha256": "66054b0ba37bc6d3e5dd76649258b8143f7f70e5d837123cb1f215d0405ba144"
+      "sha256": "0ec0d733b9144c5fbe51d3008015788b40e3de9cc35e1671301a951395ca83a9"
     },
     "plugin.json": {
-      "sha256": "c962031383369b2dcebcf5d535ca56845132e8b850a78fffbb13da401d40616d"
+      "sha256": "decbeeb3e80176b5917a4c8958013b4ce300703bdb1fd3d14b4b60e8de61ecf8"
     }
   }
 }

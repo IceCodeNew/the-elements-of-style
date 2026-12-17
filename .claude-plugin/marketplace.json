@@ -5,7 +5,7 @@
     "url": "https://github.com/IceCodeNew"
   },
   "metadata": {
-    "description": "Writing skills: install one genre skill (writing-tech or writing-personal) and the language skills you write in (writing-en, writing-ja, writing-zh)",
+    "description": "Writing skills: install writing-tech and the language skills you write in (writing-en, writing-ja, writing-zh)",
     "version": "2.0.0"
   },
   "plugins": [
@@ -18,16 +18,8 @@
       "skills": ["./skills/writing-tech"]
     },
     {
-      "name": "writing-personal",
-      "description": "Rules for personal writing in any language: blog posts, essays, newsletters, social posts",
-      "version": "2.0.0",
-      "source": "./",
-      "strict": false,
-      "skills": ["./skills/writing-personal"]
-    },
-    {
       "name": "writing-en",
-      "description": "English-only rules; use with writing-tech or writing-personal",
+      "description": "English-only rules; use with writing-tech",
       "version": "2.0.0",
       "source": "./",
       "strict": false,
@@ -35,7 +27,7 @@
     },
     {
       "name": "writing-ja",
-      "description": "Japanese-only rules; use with writing-tech or writing-personal",
+      "description": "Japanese-only rules; use with writing-tech",
       "version": "2.0.0",
       "source": "./",
       "strict": false,
@@ -43,7 +35,7 @@
     },
     {
       "name": "writing-zh",
-      "description": "Chinese-only rules; use with writing-tech or writing-personal",
+      "description": "Chinese-only rules; use with writing-tech",
       "version": "2.0.0",
       "source": "./",
       "strict": false,
