@@ -38,22 +38,5 @@
     "text": "(?i)\\b(in order to|due to the fact that|ha(s|d) the ability to|in the event that|in many cases)\\b"
    }
   ]
- },
- {
-  "id": "en-personal-notes-edit",
-  "skills": [
-   "writing-personal",
-   "writing-en"
-  ],
-  "source": "BH-P15, BH-P18, BH-P10, EOS-R06",
-  "prompt": "Edit this paragraph from my blog post. Keep my facts, my opinions and my first-person voice; change only the wording that needs it. Output only the edited paragraph.\n\nLast spring I finally moved my notes from Evernote to plain Markdown files in a Git repo, marking a turning point in how I work. The repo now serves as my single source of truth, and it boasts over 2,000 notes. In order to sync it to my phone, I use Working Copy, which has the ability to pull in the background. The sync isn't real-time, but my notes are up-to-date by the time I sit down at my desk, reflecting the reliability of a simple setup. It took two weekends. Worth it.",
-  "checks": [
-   {
-    "id": "hyphen-open-after-verb",
-    "rule": "en.hyphenation",
-    "kind": "absent",
-    "text": "(?i)\\b(isn['’]t|is not|wasn['’]t|was not) real-time\\b|\\b(are|stay|is) up-to-date\\b"
-   }
-  ]
  }
 ]

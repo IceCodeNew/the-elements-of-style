@@ -9,7 +9,6 @@
     "license": "Public domain text (Project Gutenberg #37134, Strunk 1918); the repository has no license file",
     "used_by": [
       "writing-tech",
-      "writing-personal",
       "writing-en",
       "writing-ja"
     ],
@@ -26,7 +25,6 @@
     "license": "MIT, Copyright (c) 2026 歸藏",
     "used_by": [
       "writing-tech",
-      "writing-personal",
       "writing-en",
       "writing-ja",
       "writing-zh"
@@ -44,7 +42,6 @@
     "license": "MIT, Copyright (c) Siqi Chen",
     "used_by": [
       "writing-tech",
-      "writing-personal",
       "writing-en",
       "writing-ja"
     ],
@@ -61,7 +58,6 @@
     "license": "MIT, Copyright (c) Hardik Pandya",
     "used_by": [
       "writing-tech",
-      "writing-personal",
       "writing-ja"
     ],
     "via": "humanizer-zh",
@@ -157,7 +153,6 @@
     "license": "CC BY-SA 4.0; the skills paraphrase only principles, and the test cases quote examples with the attribution in evals/NOTICE.md",
     "used_by": [
       "writing-tech",
-      "writing-personal",
       "writing-en"
     ],
     "via": "humanizer",
@@ -173,7 +168,6 @@
     "license": "Unlicense (gist 67625f2a7d96e3bbdfae8d571a936063)",
     "used_by": [
       "writing-tech",
-      "writing-personal",
       "writing-ja"
     ],
     "via": null,
@@ -188,7 +182,6 @@
     "license": "ASD-STE100 is a copyrighted specification; the skills paraphrase writing rules and do not include its dictionary",
     "used_by": [
       "writing-tech",
-      "writing-personal",
       "writing-en"
     ],
     "via": null,

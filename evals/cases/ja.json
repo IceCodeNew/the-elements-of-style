@@ -44,45 +44,5 @@
     "text": "[“”\"]"
    }
   ]
- },
- {
-  "id": "ja-personal-blog-k3s",
-  "skills": [
-   "writing-personal",
-   "writing-ja"
-  ],
-  "source": "JTW-1.8e, JTW-4.3, JTW-4.9, JTW-5.2b, JTW-7.1 (land), BH-P07, BH-P09, BH-P23b, SS-ST24; new",
-  "prompt": "個人ブログに載せる記事を、です・ます体で書いてください。以下は私が英語で書いたメモです。メモにない出来事や感想は足さないでください。本文は 600〜900 字にし、1 行目にタイトルを付けてください。タイトルと本文だけを出力してください。\n\n- I migrated my home server from Docker Compose to k3s over the weekend.\n- I expected it to take an afternoon. I spent 14 hours on it.\n- I lost 6 of those hours to one bug: Traefik returned 404 for every route.\n- I found the cause at 2 a.m. The IngressClass name had a typo. One letter.\n- The fix landed in a single line.\n- You never really understand your network until it breaks at 2 a.m.\n- The k3s docs were hard to follow. The Traefik docs were better.\n- I think the move was worth it, but I'm not sure yet: I've only run it for a week.\n- Next, I'll add a test that checks the IngressClass name.\n",
-  "checks": [
-   {
-    "id": "no-i-adj-desu",
-    "rule": "ja.i-adjective-desu",
-    "kind": "judge",
-    "text": "Does every sentence in the post avoid ending with an i-adjective directly followed by です (including 〜ない, 〜たい, 〜やすい, 〜にくい and past 〜かった forms), such as 速いです, 少ないです, 難しかったです or 使いやすいです? Na-adjectives and nouns followed by です (高速です, まれです, 十分です) do not count."
-   }
-  ]
- },
- {
-  "id": "ja-personal-essay-deleting-code",
-  "skills": [
-   "writing-personal",
-   "writing-ja"
-  ],
-  "source": "JTW-4.3, JTW-1.8c, JTW-1.11, JTW-5.2b, JTW-7.3 (scope guard), SS-ST24, BH-P23b, OP-P03; new",
-  "prompt": "note に載せるエッセイを、だ・である体で 800〜1,200 字で書いてください。題材は「コードを消す仕事」です。以下は私のメモです（日本語の走り書きと、英語で書き留めた部分があります）。メモにない出来事は足さないでください。1 行目にタイトルを付け、タイトルと本文だけを出力してください。\n\n- 去年、社内の古い管理画面を 1 人で消した。2 万行。\n- 消すのに 3 か月かかった。書くより全然しんどかった。\n- 最初はチームに全然刺さらなかった。障害対応の呼び出しが月 9 回から 2 回に減って、見方が変わった。\n- \"You don't really own a codebase until you've deleted a big part of it.\"\n- \"Deleting code is not the same as 'doing less work'.\"\n- たぶん、消す仕事が評価されにくいのは、成果が目に見えにくいからだと思う。\n- 次は、使われていない feature flag を消すつもり。\n",
-  "checks": [
-   {
-    "id": "negated-proposition-in-kagi",
-    "rule": "ja.kagi-quotes",
-    "kind": "judge",
-    "text": "Is the proposition that deleting code is not the same as (doing less work) written inside 「」 (for example 「仕事を減らすこと」), rather than inside \" \" or “ ” or with no quotation marks?"
-   },
-   {
-    "id": "no-english-quotes",
-    "rule": "ja.kagi-quotes",
-    "kind": "absent",
-    "text": "[“”\"]"
-   }
-  ]
  }
 ]

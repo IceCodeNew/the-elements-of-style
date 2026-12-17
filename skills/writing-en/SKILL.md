@@ -1,11 +1,11 @@
 ---
 name: writing-en
-description: "Use when writing or editing English text, together with writing-tech or writing-personal. Covers English grammar, word choice and hyphenation."
+description: "Use when writing or editing English text, together with writing-tech. Covers English grammar, word choice and hyphenation."
 ---
 
 # Writing English
 
-These rules hold only for English. Use them together with `writing-tech` or `writing-personal`.
+These rules hold only for English. Use them together with `writing-tech`.
 
 ## Sources
 

@@ -7,17 +7,16 @@ Tag every upstream rule with exactly one destination, in the audit file of its s
 | Skill | Holds |
 |---|---|
 | `writing-tech` | Rules for good technical text in every language: docs, READMEs, runbooks, procedures, code comments, commit messages, PR descriptions, error, log, CLI and UI text, postmortems, design docs, technical articles and books |
-| `writing-personal` | Rules for good personal text in every language: blog posts, essays, newsletters, social posts |
 | `writing-en`, `writing-ja`, `writing-zh` | Rules that hold only in that language |
 
 A test source (`used_by: ["evals"]` in `maintenance/upstreams.json`) is audited with the same tags. Its rows also name the candidate rule that each counter-example tests.
 
 ## Destinations
 
-- `BOTH`: good writing in both genres and every language. It goes into `writing-tech` and `writing-personal`.
-- `TECH`: good writing in every language, for technical text only.
-- `PERSONAL`: good writing in every language, for personal writing only.
-- `EN`, `JA`, `ZH`: the rule depends on that language's words, punctuation, grammar (tense, articles, particles, measure words, word order), typography or conventions. Add `/TECH` or `/PERSONAL` if it also depends on the genre.
+- `BOTH`: historical tag for good writing across genres in every language; goes into `writing-tech`.
+- `TECH`: good writing in every language, for technical text.
+- `PERSONAL`: historical tag for personal writing only (no active skill; out of scope for new audits, use `X-SCOPE`).
+- `EN`, `JA`, `ZH`: the rule depends on that language's words, punctuation, grammar (tense, articles, particles, measure words, word order), typography or conventions. Add `/TECH` if it also depends on technical text.
 - `X-DEAI`: excluded. The rule's purpose is to hide signs of machine authorship. It would not improve a text that a careful human wrote, or careful writers use the flagged form legitimately (rule-of-three counts, dash counts, emoji, "Certainly!", curly quotes).
 - `X-DUP`: excluded, because another rule says the same thing. Name it.
 - `X-SCOPE`: excluded, because it is about the upstream's process, tooling, scoring or output format, not about writing.

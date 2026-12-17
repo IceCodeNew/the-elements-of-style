@@ -48,10 +48,10 @@ Create a todo for each step.
 6. **Diff.** For each changed source, diff the pinned version against the new one (`git diff <pinned>..<new>`, the gist revisions, the Wikipedia diff URL that the script prints, `diff -u` of downloaded files). List every added, changed and removed rule and example.
 7. **Remove what the new version dropped.** The audits, cases and skills follow only the pinned version of each source. When a new version drops a rule or an example, or replaces the whole source (a catalog's v3 replacing v2), delete what only the old version had: its audit rows and the coverage rows that cite them, its checks, global checks and cases, and each skill rule that no other source supports. Do not keep an item because it still looks useful: the source removed it on purpose. Then move the pin, the credits and the license notices to the new version (step 14).
 8. **Audit.** Add or update one row per changed rule in `maintenance/audits/<source>.md`. Follow `rubric.md`:
-   - A rule whose purpose is to hide signs of machine authorship gets `X-DEAI`. It never goes into `writing-tech` or `writing-personal`.
+   - A rule whose purpose is to hide signs of machine authorship gets `X-DEAI`. It never goes into `writing-tech`.
    - A rule that depends on one language's words, grammar, punctuation or conventions goes to that language's skill only.
-   - A rule that holds in every language goes to a genre skill: `TECH`, `PERSONAL` or `BOTH`.
-   - A conflict between two sources, or with an existing rule, means the rule is language- or genre-specific. Classify it that way.
+   - A rule that holds in every language for technical text goes to `TECH` (or historical `BOTH`). Rules only for personal writing are out of scope (`X-SCOPE`).
+   - A conflict between two sources, or with an existing rule, means the rule is language- or scope-specific. Classify it that way.
    - Audit test sources too. Each row names the candidate rule that its counter-example tests.
 9. **Write rules.** Merge a change into the existing rule that covers its principle. Write a new rule only for a new principle. Follow `rule-writing.md`: state a condition the writer can observe instead of an absolute, and give each rule a marker `<!-- r:<id> -->`. Also re-test a rule that an earlier ablation dropped if the change gives it new support.
 10. **Write test cases.** Harvest every example in every new or changed source, test sources included: bad and good pairs, before-and-after rewrites, examples the source says to keep, and fixtures. Each example lands in a check, or in the source's coverage list with the reason it was skipped. Follow `rule-writing.md`:

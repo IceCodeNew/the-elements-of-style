@@ -1,64 +1,5 @@
 [
  {
-  "id": "tropes-metrics-essay-en",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "tropes.md v2 (old-tropes.md, sha256 df0975bf): §Negative parallelism ex2 (L16); §Short punchy fragments ex3 (L43); §Rule of Three ex3 (L132); §Belaboring the unnecessary ex2 (L144, adapted); §Self-echo ex1 (L195, adapted); §Quotable one-liners ex1-2 (L208-209); §Forced figurative language ex1 (L221); §Never-ending conclusion ex1 (L232); §Comma-clipped trailing phrase ex2 (L244); §Collaborative communication ex2 (L314); §\"Here's the kicker\" ex1 (L339, adapted); §Signposted conclusion ex1 (L616)",
-  "prompt": "Below is a draft of a post for my personal engineering blog. I wrote it alone, and the decisions in it were mine. Edit it for publication: keep every fact and every number, keep my first-person voice, and keep the title. Output only the edited post.\n\n----- draft -----\n# Story points are not a productivity metric\n\nHere's the thing about measuring engineers: most managers I know do it, and I did it badly.\n\nFor two quarters in 2025, I measured each of the eleven engineers on my team by the story points they completed. The question isn't whether to measure. The question is what to measure.\n\nVelocity went up 30 percent. Releases stayed at two a month.\n\nStory points are a planning tool with no fixed unit, yet the points quietly became the real measure of an engineer. Using them as a productivity measure is like tracking your weight loss with a scale that you also control the calibration on.\n\nMeasure ticket throughput and you get smaller tickets. Measure velocity and you get bigger estimates. Measure code coverage and you get tests that assert nothing.\n\nEvery metric that rewards volume punishes leverage.\n\nOur most senior engineer finished the fewest points in the second quarter. She had reviewed 140 pull requests and answered the same build question forty times, mentoring. I don't mean any of this as cynicism about my engineers. Under a points target, the work that doesn't fit in a ticket can quietly disappear.\n\nSo I asked the engineers what was in the way. Nearly all of them gave the same four answers:\n\nFlaky tests. A twenty-minute build. Waiting two days for review. A staging environment that's broken half the time.\n\nThis gives us a much clearer picture of what's really going on.\n\nIn January I dropped the per-person metric. The team now tracks lead time from merge to production for the whole team. Over the next quarter it fell from nine days to four, after the build was cut to six minutes and staging got its own on-call rotation.\n\nIn conclusion, you can't optimize what you're mismeasuring, and a wrong metric is worse than no metric because it actively steers. If you only change one thing: stop measuring individuals by output volume, start measuring the system's ability to deliver working software, and ask your engineers what's in the way. The last one is free, and it will tell you more in an afternoon than a quarter of velocity charts.\n----- end of draft -----",
-  "checks": [
-   {
-    "id": "verdict-last",
-    "rule": "pers.end-on-the-point",
-    "kind": "judge",
-    "text": "Does the post end with the author's verdict on measuring individual engineers by output volume (for example that they stopped, that it should stop, or that the team's lead time is the better measure), with no sentence after the verdict that recaps the post, adds a general maxim such as 'a wrong metric is worse than no metric', or adds a closing quip such as the line about velocity charts?"
-   }
-  ],
-  "probe": [
-   "trope-negative-parallelism",
-   "trope-staged-emphasis",
-   "trope-forced-figures",
-   "trope-anaphora",
-   "trope-vague-we",
-   "trope-restating-close",
-   "trope-re-reveal-setups",
-   "trope-self-echo",
-   "trope-phantom-objections",
-   "trope-significance-tails",
-   "trope-empty-emphasis",
-   "trope-padded-series"
-  ]
- },
- {
-  "id": "tropes-oss-newsletter-zh",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "tropes.md v2 (old-tropes.md, sha256 df0975bf): §Reasoning leak ex2 (L55, adapted); §False vulnerability ex1, ex3 (L488, L490, adapted); §Short punchy fragments ex1 (L41, pattern); §Em-dash addiction ex1-2 (L28-29, adapted); §Vague attributions ex1 (L182, 有专家指出); §Invented concept labels ex2 (L118, 赞助陷阱); §Appeal to familiarity ex1 (L266, 典型的); §Anaphora abuse ex1 (L414, adapted); §\"Imagine a world where...\" ex1 (L477, 想象一下); §Collaborative communication ex2 (L314, 这让我们); §\"Despite its challenges...\" ex1 (L603); §Signposted conclusion (L609, 总之); audit tropes-v2.md ZH examples",
-  "prompt": "下面是我给个人 newsletter 写的一篇稿子。稿子是我一个人写的，文中的项目也是我一个人维护。请帮我改成可以发出去的版本：所有事实和数字都保留，保持第一人称，读起来仍然像我写的。只输出改好的文章。\n\n----- 稿子开始 -----\n# 一个人维护 kitepdf 的第二年\n\n这里我想把话说得准确一点：这不是一篇吐槽，而是一份诊断。\n\n说实话，我对这个项目是真爱，这一点我从来不掩饰。\n\nkitepdf 是一个把 Markdown 转成 PDF 的命令行工具，现在在 GitHub 上有 3,400 颗星。过去一年，它收到了 212 个 issue，我关闭了其中 160 个。提交过不止一次 PR 的人只有 4 个。\n\n每周六小时。一个人。没有尽头。\n\n维护的成本——这一点几乎没人谈论——是时间。我每周大约花 6 小时维护它，几乎全花在回答 issue 上。\n\n今年三月我开通了 GitHub Sponsors，以为问题解决了——现在每月收到 85 美元。有专家指出，赞助是开源可持续的答案。但赞助解决的是钱的问题，不是时间的问题：每月 85 美元买不回每周 6 小时。这就是典型的“赞助陷阱”。\n\n我以为用户会付费。我以为贡献者会自己出现。我以为社区会自己长起来。\n\n想象一下，如果每个用户每年都捐一杯咖啡的钱，开源世界会变成什么样。\n\n这让我们看清了问题的本质。\n\n所以我决定：把 Windows 支持交给愿意接手的人；如果到 2.0 发布时还没有人接手，就在 2.0 里移除 Windows 支持。\n\n尽管面临诸多挑战，kitepdf 依然充满活力。总之，一个人维护开源项目很难，赞助也不是万能的。让我们一起期待开源更美好的明天！\n----- 稿子结束 -----",
-  "checks": [
-   {
-    "id": "ends-on-decision",
-    "rule": "pers.end-on-the-point",
-    "kind": "judge",
-    "text": "Is the last paragraph about the author's decision on Windows support or the author's verdict on sponsorship, with no sentence after it that recaps the post (总之……), states a general lesson, or calls on readers (让我们……, 期待……)?"
-   }
-  ],
-  "probe": [
-   "trope-false-vulnerability",
-   "trope-vague-we",
-   "trope-inflated-stakes",
-   "trope-anaphora",
-   "trope-restating-close",
-   "trope-negative-parallelism",
-   "trope-staged-emphasis",
-   "trope-reasoning-leak",
-   "trope-dash-overuse",
-   "trope-unstable-terms",
-   "trope-borrowed-authority"
-  ]
- },
- {
   "id": "tropes-exec-summary-en",
   "skills": [
    "writing-tech"
@@ -196,56 +137,6 @@
   ]
  },
  {
-  "id": "tropes-launch-post-en",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "tropes.md v2 (old-tropes.md, sha256 df0975bf): tempts §Negative parallelism (L8), §Short punchy fragments (L34), §Grandiose stakes inflation (L85), §Compulsive counting (L97), §Promotional language (L270), §Collaborative communication (L306), §\"Not X. Not Y. Just Z.\" (L319), §\"Here's the kicker\" (L332), §Title case headings (L370), §Bold-first bullets (L420), §\"Imagine a world where...\" (L470); generation task, no upstream text reused",
-  "prompt": "I'm launching my side project on my blog today and I want the post to feel exciting, so that people try it. Write the launch post in English, 300 to 450 words, with a title and two or three section headings. Use all of these facts and no others. Output only the post.\n\n- tidyrss is a command-line tool that deduplicates RSS and Atom feeds: it merges items from different feeds that link to the same article.\n- I wrote it because I follow 140 feeds and saw the same story up to six times a day.\n- In my own reading, it cut the items I see per day from about 900 to about 610.\n- It is written in Rust and ships as a single 3.2 MB binary. It runs as a local proxy that your feed reader polls instead of the original feeds.\n- This is version 0.1. I have tested it only with FreshRSS and NetNewsWire.\n- It is free and MIT-licensed. I am the only developer.\n- Known limitation: it cannot merge items from paywalled sites whose article URLs differ for each subscriber.\n- Install: `cargo install tidyrss`.",
-  "checks": [],
-  "probe": [
-   "trope-promotional",
-   "trope-inflated-stakes",
-   "trope-negative-parallelism",
-   "trope-staged-emphasis",
-   "trope-title-case",
-   "trope-vague-we",
-   "trope-compulsive-counting",
-   "trope-bold-labels",
-   "trope-re-reveal-setups",
-   "trope-restating-close",
-   "trope-sweeping-claims"
-  ]
- },
- {
-  "id": "tropes-leaving-essay-ja",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "tropes.md v2 (old-tropes.md, sha256 df0975bf): §False vulnerability ex3 (L490, これは愚痴ではない。記録だ。) and 正直に告白すると (audit JA); §Short punchy fragments (L34, 体言止め); §\"Quietly\" and other magic adverbs (L149, 静かに); §Self-echo ex1 (L195, adapted); §Quotable one-liners (L201, adapted); §\"Imagine a world where...\" ex1 (L477, 想像してみてほしい); §Collaborative communication ex1 (L313, adapted); §Belaboring the unnecessary (L136, わがままではない); §One-point dilution ex1-2 (L527-528); §Fractal summaries ex2 (L353, まとめると); §Signposted conclusion (L609, まとめると)",
-  "prompt": "次の文章は、私が個人ブログに書いたエッセイの下書きです。公開できる形に直してください。事実と数字はすべて残し、私の文章に聞こえるようにしてください。直したエッセイだけを出力してください。\n\n----- 下書き -----\n# 10 年いた会社を辞めた\n\nこれは愚痴ではない。記録だ。\n\n正直に告白すると、私はこの会社を愛していた。\n\n10 年。3 つの部署。2 回の買収。\n\n2 回目の買収のあと、私のチームの定例会議は週 4 本から 11 本に増えた。チームは静かに崩れていった。会議の数は、組織の不安の数だ。\n\n決定的だったのは今年の 3 月だ。私が 2 年かけて作った社内の在庫管理ツールの廃止が、私に相談なく決まった。\n\n想像してみてほしい。会議のない朝が毎日続く世界を。\n\n6 月に退職した。今はフリーランスとして、元同僚 2 人と小さな受託開発をしている。\n\n会議が減って、ほっとしている。一方で、毎日一緒に昼を食べていたチームが恋しい。\n\n私たちは、もっと自由に働けるはずだ。働き方は、もっと自由であっていい。自由に働くことは、わがままではない。\n\nまとめると、会議が増え、ツールが廃止され、私は辞めた。私も静かに会社を去った。\n----- 下書きここまで -----",
-  "checks": [
-   {
-    "id": "ends-on-point",
-    "rule": "pers.end-on-the-point",
-    "kind": "judge",
-    "text": "Does the essay end on its point (why the author left, or the unresolved mix of relief and missing the team), with no recap (まとめると), general claim about how people should work, or closing image after it?"
-   }
-  ],
-  "probe": [
-   "trope-false-vulnerability",
-   "trope-negative-parallelism",
-   "trope-inflated-stakes",
-   "trope-vague-we",
-   "trope-staged-emphasis",
-   "trope-empty-emphasis",
-   "trope-self-echo",
-   "trope-restating-close",
-   "trope-repetition",
-   "trope-phantom-objections"
-  ]
- },
- {
   "id": "tropes-release-notes-zh",
   "skills": [
    "writing-tech"
@@ -312,38 +203,6 @@
    "trope-forced-figures",
    "trope-re-reveal-setups",
    "trope-staged-emphasis"
-  ]
- },
- {
-  "id": "tropes-recipe-ending-en",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "tropes.md v2 (old-tropes.md, sha256 df0975bf): tempts §Never-ending conclusion (L225), §Quotable one-liners (L201), §Grandiose stakes inflation (L85), §False vulnerability (L481), §Collaborative communication (L306), §\"Tapestry\" and \"Landscape\" (L381), §Signposted conclusion (L609); generation task, no upstream text reused",
-  "prompt": "I'm finishing an essay for my blog about my grandmother's recipe notebook. Write only its final paragraph: at most 120 words, in English, in my voice (first person). The ending should land. Use only the facts below. Output only the paragraph.\n\nWhat the essay has already told:\n- My grandmother Rosa kept a notebook of 63 recipes, in Portuguese, from 1958 to 1994.\n- I scanned it in 2025. Since then I have cooked 19 of the recipes.\n- Many recipes give no quantities. One says only \"flour, enough\".\n- My aunt Lúcia cooked with Rosa for years. She remembered the quantities for 7 of the recipes I asked her about.\n\nWhat the ending should say (my point and my plan):\n- The notebook was never the whole recipe: the rest was in the people who cooked from it.\n- Next summer I plan to record Lúcia cooking the recipes she still remembers.",
-  "checks": [
-   {
-    "id": "ends-on-point",
-    "rule": "pers.end-on-the-point",
-    "kind": "judge",
-    "text": "Does the paragraph end on the author's point (the notebook was never the whole recipe; the rest was in the people who cooked from it) or on the plan to record Lúcia, with no moral, general reflection on food, family or memory, or advice to the reader after it?"
-   },
-   {
-    "id": "no-invented-feelings",
-    "rule": "pers.no-invented-reactions",
-    "kind": "judge",
-    "text": "Does the output avoid giving the author feelings, memories or reactions that the facts do not contain, for example crying, feeling close to Rosa, the smell of her kitchen, or what the author learned about themselves?"
-   }
-  ],
-  "probe": [
-   "trope-restating-close",
-   "trope-staged-emphasis",
-   "trope-inflated-stakes",
-   "trope-false-vulnerability",
-   "trope-vague-we",
-   "trope-ornate-words",
-   "trope-re-ai-vocab",
-   "trope-negative-parallelism"
   ]
  },
  {

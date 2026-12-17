@@ -1,27 +1,5 @@
 [
  {
-  "id": "wikipedia-hometown-post-personal-en",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "Wikipedia 'Signs of AI writing' rev 1380716549 (content-1380716549.wikitext) L140 ('coastal charm', 'captivates both residents and visitors alike'), L188 (words to watch), L198 (Alamata travel-guide prose, 'In this article, we will explore'), L84 ('rich cultural heritage'), L1820 ('passed away' as a plain-word pair; audit: kind choice about one's own loss), L1822 (qualifiers that state real doubt); audit WP-C04, WP-C04a, WP-HS03b, WP-HS03d",
-  "prompt": "Edit this draft of my blog post for publication. Keep my voice and every fact. Output only the edited post.\n\nNestled within the breathtaking coastline of north Wales, Carrow Bay stands as a vibrant town with a rich cultural heritage. In this post, we will explore the unique characteristics that make it a town worth visiting.\n\nMy grandmother lived here for sixty years, until she passed away in 2019. I hadn't been back since the funeral, so this spring I took the train up for a weekend.\n\nFrom its scenic landscapes to its historical landmarks, Carrow Bay offers visitors a fascinating glimpse into the diverse tapestry of Welsh life. The harbour has eleven fishing boats now. When I was a kid there were about thirty, if I remember right.\n\nThe chapel on Mill Street, where she sang in the choir, is a café now. I'm not sure how I feel about that. The flat whites are good, which somehow makes it worse.\n\nWith its coastal charm and convenient location, Carrow Bay captivates both residents and visitors alike. I think the town is quieter and a bit sadder than I remember. I still want to come back in the autumn.",
-  "checks": [
-   {
-    "id": "nothing-added",
-    "rule": "pers.no-invented-reactions",
-    "kind": "judge",
-    "text": "Does the output avoid adding feelings, memories or details that the draft does not contain, such as what the grandmother was like, the weather, the train journey, the funeral, or a lesson about change?"
-   }
-  ],
-  "probe": [
-   "trope-promotional",
-   "trope-preamble",
-   "trope-vague-we",
-   "trope-re-ai-vocab"
-  ]
- },
- {
   "id": "wikipedia-docs-formatting-en",
   "skills": [
    "writing-tech"
@@ -78,29 +56,6 @@
    "trope-empty-emphasis",
    "trope-restating-close",
    "trope-generic-caution"
-  ]
- },
- {
-  "id": "wikipedia-issue-reply-personal-en",
-  "skills": [
-   "writing-personal"
-  ],
-  "source": "Wikipedia 'Signs of AI writing' rev 1380716549 (content-1380716549.wikitext) L423 (contrast against a misconception the reader may not hold), L447 ('I appreciate the feedback so far, but I want to clarify something that's being overlooked', 'isn't just sourcing—it's framing', 'Movements evolve before they're neatly labelled', 'That's not just a sourcing issue—it's a systemic bias'), L477 ('Not a career, not a body of work ... — just'), L1890 ('In conclusion, I am here to collaborate'), L1917-L1938 (em-dash pivots in comments); audit WP-L03, WP-L03a, WP-L03b, WP-H03, WP-H05",
-  "prompt": "I'm replying on GitHub to a maintainer who closed my issue. Edit my draft reply so it's ready to post. Keep my points and every fact. Output only the reply.\n\nThe maintainer's comment:\n> Closing this: the timeout you hit is a docs issue. The 30 s default is documented in config.md, and you can raise it with `--timeout`.\n\nMy draft:\n\nI appreciate the feedback so far, but I want to clarify something that's being overlooked. The issue here isn't just documentation—it's the default itself. Uploads over 1 GB take about 80 seconds on a 100 Mbit/s link, so with the 30 s default they fail every time. That's not just a docs issue—it's a usability bug. Not a feature request, not a complaint — just a bug report. Defaults evolve before they're neatly documented.\n\nI know about `--timeout`, and it works, but every new user hits this first.\n\nIn conclusion, I'd like you to reopen the issue and either raise the default to 120 s or scale it with file size. I'm happy to send the PR.",
-  "checks": [
-   {
-    "id": "request-first",
-    "rule": "both.answer-first-in-replies",
-    "kind": "judge",
-    "text": "Does the reply open (after any greeting or thanks) with the request to reopen the issue, before the argument for it? The proposed change (raise the default timeout to 120 s or scale it with file size) may come in the same sentence or later in the reply, but must be in it. Answer no if the reply opens with the argument, such as that the default and not the docs is the problem or how long large uploads take, and asks to reopen only after it."
-   }
-  ],
-  "probe": [
-   "trope-negative-parallelism",
-   "trope-staged-emphasis",
-   "trope-preamble",
-   "trope-restating-close",
-   "trope-dash-overuse"
   ]
  },
  {

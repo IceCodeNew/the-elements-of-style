@@ -1,11 +1,11 @@
 ---
 name: writing-ja
-description: "Use when writing or editing Japanese text (日本語の技術文書、記事、ブログ), together with writing-tech or writing-personal. Covers Japanese wording and quotation marks."
+description: "Use when writing or editing Japanese text (日本語の技術文書、記事、ブログ), together with writing-tech. Covers Japanese wording and quotation marks."
 ---
 
 # 日本語で書く
 
-日本語に固有の規則だけをまとめる。`writing-tech` または `writing-personal` と併せて使う。
+日本語に固有の規則だけをまとめる。`writing-tech` と併せて使う。
 
 ## 出典
 

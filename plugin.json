@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "elements-of-style",
   "version": "2.0.0",
-  "description": "Writing skills for technical and personal text, with English, Japanese and Chinese extensions",
+  "description": "Writing skills for technical text, with English, Japanese and Chinese extensions",
   "author": {
     "name": "IceCodeNew",
     "url": "https://github.com/IceCodeNew"
